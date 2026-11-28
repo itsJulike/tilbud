@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-28T00:28+01:00",
+ "opdateret": "2026-11-28T15:18+01:00",
  "i_dag": "2026-11-28",
  "varer": [
   {
@@ -26,7 +26,7 @@
     "noter": [
      "max 6 pakker"
     ],
-    "beskrivelse": "Faxe Kondi eller Pepsi Max: Sælges i hele forpakninger Maks. 6 pakker pr. kunde 24 x 33 cl. Literpris 8,21 + pant. 1 pakke.",
+    "beskrivelse": "Faxe Kondi eller Pepsi Max*: 24 x 33 cl. Literpris 8,21 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
     "gaelder_nu": true,
     "foerst_set": "2026-11-25"
    },
@@ -49,7 +49,7 @@
      "noter": [
       "max 6 pakker"
      ],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Sælges i hele forpakninger Maks. 6 pakker pr. kunde 24 x 33 cl. Literpris 8,21 + pant. 1 pakke.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max*: 24 x 33 cl. Literpris 8,21 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
      "gaelder_nu": true,
      "foerst_set": "2026-11-25"
     },
