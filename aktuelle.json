@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-11-28T23:09+01:00",
- "i_dag": "2026-11-28",
+ "opdateret": "2026-11-29T15:22+01:00",
+ "i_dag": "2026-11-29",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -30,7 +30,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-11-25"
    },
-   "antal_nu": 10,
+   "antal_nu": 7,
    "tilbud": [
     {
      "butik": "365discount",
@@ -63,27 +63,6 @@
      "enhed": "l",
      "enhedspris": 8.21,
      "pakning": "24 × 33 cl",
-     "type": "flaske",
-     "stykpris": 2.71,
-     "fra": "2026-11-26",
-     "til": "2026-11-28",
-     "noter": [
-      "max 6 kasser"
-     ],
-     "beskrivelse": "Pepsi Max 📦 24 x 33 cl PET-flasker: 🥤🔥 BESTIL OG HENT! – JA TAK PÅ PEPSI MAX ELLER FAXE KONDI ! 🔥🥤 ✔️ DETTE TILBUD FINDES I BUTIKKEN TIL SAMME PRIS ✔️ ♥️OBS DER ER IKKE BLEVET LEVERET FAXE KONDI PINK LEMONADE♥️ 😍 Afhent fra fredag – så er det tid til at fylde køleskabet op! 😍 🥤 Pepsi Max el. Faxe kondi 📦 24 x 33 cl PET-flasker 💥BLACK FRIDAY – JA TAK PRIS 💥 ✨ KUN 64,99 KR. PR. KASSE + PANT ✨ 🚨 MAX. 6 KASSER PR. KUNDE 📅 AFHENTNING FRA FREDAG MORGEN I BUTIKKEN OVERFOR GRØNT AFDELINGEN ♥️ 📍 Løvbjerg Horsens",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-27"
-    },
-    {
-     "butik": "Løvbjerg",
-     "pris": 64.99,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.21,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.21,
-     "pakning": "24 × 33 cl",
      "type": "?",
      "stykpris": 2.71,
      "fra": "2026-11-27",
@@ -92,44 +71,6 @@
       "antal udregnet fra samlet mængde"
      ],
      "beskrivelse": "Pepsi Max el. Faxe Kondi sodavand: Gælder viste varianter",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-25"
-    },
-    {
-     "butik": "nemlig",
-     "pris": 69.95,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.83,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.83,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 2.91,
-     "fra": "2026-11-23",
-     "til": "2026-11-28",
-     "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 20 - 24 x 0,33 l · Frit valg / Flere varianter",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-27"
-    },
-    {
-     "butik": "nemlig",
-     "pris": 69.95,
-     "antal": 20,
-     "cl": 33,
-     "literpris": 10.6,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 10.6,
-     "pakning": "20 × 33 cl",
-     "type": "?",
-     "stykpris": 3.5,
-     "fra": "2026-11-23",
-     "til": "2026-11-28",
-     "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 20 x 0,33 l · Frit valg / Flere varianter · 3,50 - 69,95 kr./stk",
      "gaelder_nu": true,
      "foerst_set": "2026-11-25"
     },
@@ -280,7 +221,7 @@
     "noter": [
      "Kærgården Let ikke nævnt"
     ],
-    "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 80,00. 1 pakke",
+    "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 80,00.",
     "gaelder_nu": true,
     "foerst_set": "2026-11-26"
    },
@@ -325,7 +266,7 @@
      "noter": [
       "Kærgården Let ikke nævnt"
      ],
-     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 80,00. 1 pakke",
+     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 80,00.",
      "gaelder_nu": true,
      "foerst_set": "2026-11-26"
     },
