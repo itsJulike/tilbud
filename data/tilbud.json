@@ -1,14 +1,14 @@
 {
  "Kærgården Let|Brugsen|2026-11-20|2026-12-03|16.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g. Kg-pris 80,00. 1 pakke",
+  "beskrivelse": "200 g. Kg-pris 80,00.",
   "butik": "Brugsen",
   "enhed": "kg",
   "enhedspris": 80.0,
   "foerst_set": "2026-11-26",
   "fra": "2026-11-20",
   "gram": 200,
-  "id": "1NIrlNSQiB9N2SuWvdjKw",
+  "id": "JiAFlL61JU3vsbzHc9td7",
   "kilopris": 80.0,
   "maengde": 200,
   "noter": [
@@ -111,7 +111,7 @@
   "foerst_set": "2026-11-26",
   "fra": "2026-11-27",
   "gram": 200,
-  "id": "huoyVaO1zg7ylUapZwDMM",
+  "id": "2xiBtW_ahjsagmWtg81H-",
   "kilopris": 84.95,
   "maengde": 200,
   "noter": [
@@ -208,6 +208,32 @@
   "type": "?",
   "vare": "Kærgården Let"
  },
+ "Kærgården Let|nemlig|2026-11-30|2026-12-05|10.0|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g · Frit valg / Flere varianter · 50,00 kr./kg",
+  "butik": "nemlig",
+  "enhed": "kg",
+  "enhedspris": 50.0,
+  "foerst_set": "2026-11-30",
+  "fra": "2026-11-30",
+  "gram": 200,
+  "id": "gRccifapWg9kji4pWUcua",
+  "kilopris": 50.0,
+  "maengde": 200,
+  "noter": [
+   "„flere varianter“, Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "Kærgården",
+  "pris": 10.0,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 10.0,
+  "til": "2026-12-05",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Pepsi Max|365discount|2026-11-19|2026-11-25|89.0|24|33": {
   "antal": 24,
   "beskrivelse": "24 x 33 cl. Literpris 11,24 + pant. 1 pakke",
@@ -234,20 +260,20 @@
  },
  "Pepsi Max|365discount|2026-11-26|2026-12-02|65.0|24|33": {
   "antal": 24,
-  "beskrivelse": "24 x 33 cl. Literpris 8,21 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
+  "beskrivelse": "Sælges i hele forpakninger Maks. 6 pakker pr. kunde 24 x 33 cl. Literpris 8,21 + pant. 1 pakke.",
   "butik": "365discount",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 8.21,
   "foerst_set": "2026-11-25",
   "fra": "2026-11-26",
-  "id": "xABYOWA1h-156plCOce0Q",
+  "id": "wIllhedsNJ1a4pGAfnAy6",
   "literpris": 8.21,
   "maengde": 33,
   "noter": [
    "max 6 pakker"
   ],
-  "overskrift": "Faxe Kondi eller Pepsi Max*",
+  "overskrift": "Faxe Kondi eller Pepsi Max",
   "pris": 65.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -452,7 +478,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-11-25",
   "fra": "2026-11-27",
-  "id": "X7j2ClCoXK3j1mgHFU2rI",
+  "id": "wNOcphtDrzBgQ4S5G-ajC",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [

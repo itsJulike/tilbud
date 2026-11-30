@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 29/11/2026 kl. 23:10. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 30/11/2026 kl. 18:04. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -10,7 +10,6 @@ Opdateret 29/11/2026 kl. 23:10. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Dag | Billigst | Kr/l | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| søn 29/11 | 365discount | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
 | man 30/11 | 365discount | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
 | tir 1/12 | 365discount | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
 | ons 2/12 | 365discount | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
@@ -24,6 +23,7 @@ Opdateret 29/11/2026 kl. 23:10. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | tor 10/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
 | fre 11/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
 | lør 12/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
+| søn 13/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
 
 ### Gælder nu
 
@@ -31,7 +31,6 @@ Opdateret 29/11/2026 kl. 23:10. Data fra eTilbudsavis. Sorteret efter pris pr. l
 |---:|---:|---|---:|---|:-:|---|---|
 | **8,21** | 2,71 | 365discount | 65,00 | 24 × 33 cl | ? | tor 26/11 – ons 2/12 | max 6 pakker |
 | **8,21** | 2,71 | Løvbjerg | 64,99 | 24 × 33 cl | ? | fre 27/11 – tor 3/12 | antal udregnet fra samlet mængde |
-| **10,73** | 3,54 | LET-KØB | 85,00 | 24 × 33 cl | ? | man 16/11 – søn 29/11 | afhentningspris, „flere varianter“, Pepsi Max ikke nævnt |
 | **12,12** | 4,00 | Løvbjerg | 79,99 | 20 × 33 cl | dåse | fre 27/11 – tor 3/12 | flere pakninger: 6–20 stk |
 | **12,37** | 4,08 | Bilka | 49,00 | 12 × 33 cl | ? | fre 27/11 – tor 3/12 |  |
 | **12,50** | 4,12 | føtex | 99,00 | 24 × 33 cl | dåse | fre 27/11 – tor 3/12 |  |
@@ -45,19 +44,18 @@ Opdateret 29/11/2026 kl. 23:10. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 ## 🧈 Kærgården Let
 
-> **Billigst lige nu:** 80,00 kr/kg (16,00 kr/stk) hos Brugsen – 200 g for 16,00 kr, fre 20/11 – tor 3/12
+> **Billigst lige nu:** 50,00 kr/kg (10,00 kr/stk) hos nemlig – 200 g for 10,00 kr, man 30/11 – lør 5/12
 
 ### Dag for dag
 
 | Dag | Billigst | Kr/kg | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| søn 29/11 | Brugsen | **80,00** | 16,00 | 200 g | Løvbjerg 84,95 kr/kg (200 g) |
-| man 30/11 | Brugsen | **80,00** | 16,00 | 200 g | Løvbjerg 84,95 kr/kg (200 g) |
-| tir 1/12 | Brugsen | **80,00** | 16,00 | 200 g | Løvbjerg 84,95 kr/kg (200 g) |
-| ons 2/12 | Brugsen | **80,00** | 16,00 | 200 g | Løvbjerg 84,95 kr/kg (200 g) |
-| tor 3/12 | REMA 1000 | **50,00** | 10,00 | 200 g | Brugsen 80,00 kr/kg (200 g) |
-| fre 4/12 | REMA 1000 | **50,00** | 10,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
-| lør 5/12 | REMA 1000 | **50,00** | 10,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
+| man 30/11 | nemlig | **50,00** | 10,00 | 200 g | Brugsen 80,00 kr/kg (200 g) |
+| tir 1/12 | nemlig | **50,00** | 10,00 | 200 g | Brugsen 80,00 kr/kg (200 g) |
+| ons 2/12 | nemlig | **50,00** | 10,00 | 200 g | Brugsen 80,00 kr/kg (200 g) |
+| tor 3/12 | nemlig | **50,00** | 10,00 | 200 g | REMA 1000 50,00 kr/kg (200 g) |
+| fre 4/12 | nemlig | **50,00** | 10,00 | 200 g | REMA 1000 50,00 kr/kg (200 g) |
+| lør 5/12 | nemlig | **50,00** | 10,00 | 200 g | REMA 1000 50,00 kr/kg (200 g) |
 | søn 6/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | man 7/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | tir 8/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
@@ -65,13 +63,16 @@ Opdateret 29/11/2026 kl. 23:10. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | tor 10/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | fre 11/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | lør 12/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| søn 13/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 
 ### Gælder nu
 
 | Kr/kg | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
+| **50,00** | 10,00 | nemlig | 10,00 | 200 g | ? | man 30/11 – lør 5/12 | „flere varianter“, Kærgården Let ikke nævnt |
 | **80,00** | 16,00 | Brugsen | 16,00 | 200 g | ? | fre 20/11 – tor 3/12 | Kærgården Let ikke nævnt |
 | **84,95** | 16,99 | Løvbjerg | 16,99 | 200 g | ? | fre 27/11 – tor 3/12 | Kærgården Let ikke nævnt |
+| **90,00** | 18,00 | LET-KØB | 18,00 | 200 g | ? | man 30/11 – søn 13/12 |  |
 | **94,75** | 18,95 | Lidl | 18,95 | 200 g | ? | søn 3/5 – tor 31/12 | Kærgården Let ikke nævnt |
 
 ### Kommende
@@ -79,7 +80,6 @@ Opdateret 29/11/2026 kl. 23:10. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | Kr/kg | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
 | **50,00** | 10,00 | REMA 1000 | 10,00 | 200 g | ? | tor 3/12 – lør 5/12 | max 6 stk, Kærgården Let ikke nævnt |
-| **90,00** | 18,00 | LET-KØB | 18,00 | 200 g | ? | man 30/11 – søn 13/12 |  |
 
 ---
 
