@@ -1,14 +1,40 @@
 {
+ "Kærgården Let|365discount|2026-12-03|2026-12-09|15.0|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
+  "butik": "365discount",
+  "enhed": "kg",
+  "enhedspris": 75.0,
+  "foerst_set": "2026-12-01",
+  "fra": "2026-12-03",
+  "gram": 200,
+  "id": "HLFKQzt74a4yFjhFgMF1b",
+  "kilopris": 75.0,
+  "maengde": 200,
+  "noter": [
+   "Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "Kærgården smørbar",
+  "pris": 15.0,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 15.0,
+  "til": "2026-12-09",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Kærgården Let|Brugsen|2026-11-20|2026-12-03|16.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g. Kg-pris 80,00.",
+  "beskrivelse": "200 g. Kg-pris 80,00. 1 pakke",
   "butik": "Brugsen",
   "enhed": "kg",
   "enhedspris": 80.0,
   "foerst_set": "2026-11-26",
   "fra": "2026-11-20",
   "gram": 200,
-  "id": "JiAFlL61JU3vsbzHc9td7",
+  "id": "1NIrlNSQiB9N2SuWvdjKw",
   "kilopris": 80.0,
   "maengde": 200,
   "noter": [
@@ -111,7 +137,7 @@
   "foerst_set": "2026-11-26",
   "fra": "2026-11-27",
   "gram": 200,
-  "id": "2xiBtW_ahjsagmWtg81H-",
+  "id": "huoyVaO1zg7ylUapZwDMM",
   "kilopris": 84.95,
   "maengde": 200,
   "noter": [
@@ -365,14 +391,14 @@
  },
  "Pepsi Max|Brugsen|2026-11-20|2026-12-03|13.0|1|50": {
   "antal": 1,
-  "beskrivelse": "Flere varianter. 50-150 cl. Literpris maks. 26,00 + pant. Ikke egnet til børn",
+  "beskrivelse": "Flere varianter. 50-150 cl. Literpris maks. 26,00 + pant.",
   "butik": "Brugsen",
   "cl": 50,
   "enhed": "l",
   "enhedspris": 26.0,
   "foerst_set": "2026-11-25",
   "fra": "2026-11-20",
-  "id": "y6jYlbHPgu_XlF3MOnN7U",
+  "id": "UZrpou6YnHEzQArNi1TmB",
   "literpris": 26.0,
   "maengde": 50,
   "noter": [
@@ -452,7 +478,7 @@
   "enhedspris": 8.21,
   "foerst_set": "2026-11-25",
   "fra": "2026-11-27",
-  "id": "DBD6hkcH7EhqxtQpM8Gib",
+  "id": "AxHSNOXxUmRVSFWszo0jh",
   "literpris": 8.21,
   "maengde": 33,
   "noter": [
@@ -478,7 +504,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-11-25",
   "fra": "2026-11-27",
-  "id": "wNOcphtDrzBgQ4S5G-ajC",
+  "id": "X7j2ClCoXK3j1mgHFU2rI",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [

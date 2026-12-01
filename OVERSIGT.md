@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 30/11/2026 kl. 18:04. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 01/12/2026 kl. 06:48. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -10,7 +10,6 @@ Opdateret 30/11/2026 kl. 18:04. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Dag | Billigst | Kr/l | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| man 30/11 | 365discount | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
 | tir 1/12 | 365discount | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
 | ons 2/12 | 365discount | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
 | tor 3/12 | Løvbjerg | **8,21** | 2,71 | 24 × 33 cl | Løvbjerg 12,12 kr/l (20 × 33 cl) |
@@ -24,6 +23,7 @@ Opdateret 30/11/2026 kl. 18:04. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | fre 11/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
 | lør 12/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
 | søn 13/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
+| man 14/12 | føtex | **12,37** | 4,08 | 12 × 33 cl |  |
 
 ### Gælder nu
 
@@ -33,14 +33,13 @@ Opdateret 30/11/2026 kl. 18:04. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | **8,21** | 2,71 | Løvbjerg | 64,99 | 24 × 33 cl | ? | fre 27/11 – tor 3/12 | antal udregnet fra samlet mængde |
 | **12,12** | 4,00 | Løvbjerg | 79,99 | 20 × 33 cl | dåse | fre 27/11 – tor 3/12 | flere pakninger: 6–20 stk |
 | **12,37** | 4,08 | Bilka | 49,00 | 12 × 33 cl | ? | fre 27/11 – tor 3/12 |  |
+| **12,37** | 4,08 | føtex | 49,00 | 12 × 33 cl | flaske | tir 1/12 – tor 31/12 |  |
 | **12,50** | 4,12 | føtex | 99,00 | 24 × 33 cl | dåse | fre 27/11 – tor 3/12 |  |
 | **26,00** | 13,00 | Brugsen | 13,00 | 50 cl | ? | fre 20/11 – tor 3/12 | flere størrelser: 50 cl–150 cl |
 
 ### Kommende
 
-| Kr/l | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
-|---:|---:|---|---:|---|:-:|---|---|
-| **12,37** | 4,08 | føtex | 49,00 | 12 × 33 cl | flaske | tir 1/12 – tor 31/12 |  |
+_Ingen kendte endnu._
 
 ## 🧈 Kærgården Let
 
@@ -50,20 +49,20 @@ Opdateret 30/11/2026 kl. 18:04. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Dag | Billigst | Kr/kg | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| man 30/11 | nemlig | **50,00** | 10,00 | 200 g | Brugsen 80,00 kr/kg (200 g) |
 | tir 1/12 | nemlig | **50,00** | 10,00 | 200 g | Brugsen 80,00 kr/kg (200 g) |
 | ons 2/12 | nemlig | **50,00** | 10,00 | 200 g | Brugsen 80,00 kr/kg (200 g) |
 | tor 3/12 | nemlig | **50,00** | 10,00 | 200 g | REMA 1000 50,00 kr/kg (200 g) |
 | fre 4/12 | nemlig | **50,00** | 10,00 | 200 g | REMA 1000 50,00 kr/kg (200 g) |
 | lør 5/12 | nemlig | **50,00** | 10,00 | 200 g | REMA 1000 50,00 kr/kg (200 g) |
-| søn 6/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| man 7/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| tir 8/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| ons 9/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| søn 6/12 | 365discount | **75,00** | 15,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
+| man 7/12 | 365discount | **75,00** | 15,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
+| tir 8/12 | 365discount | **75,00** | 15,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
+| ons 9/12 | 365discount | **75,00** | 15,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
 | tor 10/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | fre 11/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | lør 12/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | søn 13/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| man 14/12 | Lidl | **94,75** | 18,95 | 200 g |  |
 
 ### Gælder nu
 
@@ -80,6 +79,7 @@ Opdateret 30/11/2026 kl. 18:04. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | Kr/kg | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
 | **50,00** | 10,00 | REMA 1000 | 10,00 | 200 g | ? | tor 3/12 – lør 5/12 | max 6 stk, Kærgården Let ikke nævnt |
+| **75,00** | 15,00 | 365discount | 15,00 | 200 g | ? | tor 3/12 – ons 9/12 | Kærgården Let ikke nævnt |
 
 ---
 
