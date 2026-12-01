@@ -25,6 +25,32 @@
   "type": "?",
   "vare": "Kærgården Let"
  },
+ "Kærgården Let|Bilka|2026-12-04|2026-12-10|8.95|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g. Pr. kg 44,75 FRIT VALG MAX. 6 STK. PR. VARIANT TIL DENNE PRIS",
+  "butik": "Bilka",
+  "enhed": "kg",
+  "enhedspris": 44.75,
+  "foerst_set": "2026-12-02",
+  "fra": "2026-12-04",
+  "gram": 200,
+  "id": "59LXOTipDnXzdpsP1mxwO",
+  "kilopris": 44.75,
+  "maengde": 200,
+  "noter": [
+   "max 6 stk"
+  ],
+  "overskrift": "Kærgården orginal eller let",
+  "pris": 8.95,
+  "status": "ja",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 8.95,
+  "til": "2026-12-10",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Kærgården Let|Brugsen|2026-11-20|2026-12-03|16.0|1|200": {
   "antal": 1,
   "beskrivelse": "200 g. Kg-pris 80,00. 1 pakke",
@@ -389,6 +415,32 @@
   "type": "?",
   "vare": "Pepsi Max"
  },
+ "Pepsi Max|Bilka|2026-12-04|2026-12-10|69.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.71",
+  "butik": "Bilka",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.71,
+  "foerst_set": "2026-12-02",
+  "fra": "2026-12-04",
+  "id": "EzkxI7p7tQuwR3ZnaQ7YR",
+  "literpris": 8.71,
+  "maengde": 33,
+  "noter": [
+   "max 6 stk"
+  ],
+  "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pris": 69.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.88,
+  "til": "2026-12-10",
+  "type": "dåse",
+  "vare": "Pepsi Max"
+ },
  "Pepsi Max|Brugsen|2026-11-20|2026-12-03|13.0|1|50": {
   "antal": 1,
   "beskrivelse": "Flere varianter. 50-150 cl. Literpris maks. 26,00 + pant.",
@@ -413,6 +465,54 @@
   ],
   "stykpris": 13.0,
   "til": "2026-12-03",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|Brugsen|2026-12-04|2026-12-17|89.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "18-24 x 33 cl. Literpris maks. 14,98 + pant. Sælges i hele forpakninger",
+  "butik": "Brugsen",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 11.24,
+  "foerst_set": "2026-12-02",
+  "fra": "2026-12-04",
+  "id": "NqSE1MmfPiqaROhgnjjec",
+  "literpris": 11.24,
+  "maengde": 33,
+  "noter": [],
+  "overskrift": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl",
+  "pris": 89.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 3.71,
+  "til": "2026-12-17",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|Kvickly|2026-12-04|2026-12-10|99.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
+  "butik": "Kvickly",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 12.5,
+  "foerst_set": "2026-12-02",
+  "fra": "2026-12-04",
+  "id": "hTlBO9YxcWa4aofD_jw16",
+  "literpris": 12.5,
+  "maengde": 33,
+  "noter": [],
+  "overskrift": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl",
+  "pris": 99.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 4.12,
+  "til": "2026-12-10",
   "type": "?",
   "vare": "Pepsi Max"
  },
@@ -521,6 +621,32 @@
   "type": "dåse",
   "vare": "Pepsi Max"
  },
+ "Pepsi Max|Løvbjerg|2026-12-01|2026-12-03|64.99|24|33": {
+  "antal": 24,
+  "beskrivelse": "🥤🔥 BESTIL OG HENT! – JA TAK PÅ PEPSI MAX ELLER FAXE KONDI ! 🔥🥤 ✔️ DETTE TILBUD FINDES I BUTIKKEN TIL SAMME PRIS ✔️ ♥️OBS DER ER IKKE BLEVET LEVERET PEPSI MAX MED LIME♥️ 😍 Så er det tid til at fylde køleskabet op! 😍 🥤 Pepsi Max el. Faxe kondi 📦 24 x 33 cl PET-flasker ✨ KUN 64,99 KR. PR. KASSE + PANT ✨ 🚨 MAX. 6 KASSER PR. KUNDE 📅 AFHENTNING NU OG SENEST PÅ TORSDAG PÅ TORVET FORAN GRØNTEN♥️ VI SES I LØVBJERG TRØJBORG ♥️",
+  "butik": "Løvbjerg",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.21,
+  "foerst_set": "2026-12-02",
+  "fra": "2026-12-01",
+  "id": "nqgBbHUGt6r_MIr3taHPi",
+  "literpris": 8.21,
+  "maengde": 33,
+  "noter": [
+   "max 6 kasser"
+  ],
+  "overskrift": "Pepsi Max 📦 24 x 33 cl PET-flasker",
+  "pris": 64.99,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.71,
+  "til": "2026-12-03",
+  "type": "flaske",
+  "vare": "Pepsi Max"
+ },
  "Pepsi Max|MENY|2026-11-20|2026-11-26|69.95|24|33": {
   "antal": 24,
   "beskrivelse": "Flere varianter. Literpris 8,83. Max. 4 rammer pr. kunde pr. dag. Herefter er prisen 117,95 + pant pr. ramme. Afhentningspris Sælges kun i hele rammer",
@@ -600,6 +726,30 @@
   ],
   "stykpris": 2.88,
   "til": "2026-11-26",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|SuperBrugsen|2026-12-04|2026-12-10|99.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
+  "butik": "SuperBrugsen",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 12.5,
+  "foerst_set": "2026-12-02",
+  "fra": "2026-12-04",
+  "id": "ZjHwgjrsnHQNhepCAAy4e",
+  "literpris": 12.5,
+  "maengde": 33,
+  "noter": [],
+  "overskrift": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl",
+  "pris": 99.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 4.12,
+  "til": "2026-12-10",
   "type": "?",
   "vare": "Pepsi Max"
  },
