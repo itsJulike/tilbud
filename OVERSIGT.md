@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 03/12/2026 kl. 06:12. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 03/12/2026 kl. 18:19. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -79,7 +79,7 @@ Opdateret 03/12/2026 kl. 06:12. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | **50,00** | 10,00 | nemlig | 10,00 | 200 g | ? | søn 29/11 – lør 5/12 | „flere varianter“, Kærgården Let ikke nævnt |
 | **50,00** | 10,00 | nemlig | 10,00 | 200 g | ? | man 30/11 – lør 5/12 | „flere varianter“, Kærgården Let ikke nævnt |
 | **50,00** | 10,00 | REMA 1000 | 10,00 | 200 g | ? | tor 3/12 – lør 5/12 | max 6 stk, Kærgården Let ikke nævnt |
-| **75,00** | 15,00 | 365discount | 15,00 | 200 g | ? | tor 3/12 – ons 9/12 | Kærgården Let ikke nævnt |
+| **75,00** | 15,00 | 365discount | 15,00 | 200 g | ? | tor 3/12 – ons 9/12 | max 3 pakker, Kærgården Let ikke nævnt |
 | **80,00** | 16,00 | Brugsen | 16,00 | 200 g | ? | fre 20/11 – tor 3/12 | Kærgården Let ikke nævnt |
 | **84,95** | 16,99 | Løvbjerg | 16,99 | 200 g | ? | fre 27/11 – tor 3/12 | Kærgården Let ikke nævnt |
 | **90,00** | 18,00 | LET-KØB | 18,00 | 200 g | ? | man 30/11 – søn 13/12 |  |

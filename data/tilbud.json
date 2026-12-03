@@ -1,17 +1,18 @@
 {
  "Kærgården Let|365discount|2026-12-03|2026-12-09|15.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
+  "beskrivelse": "Maks. 3 pakker pr. kunde 200 g Kg-pris 75,00. 1 pakke.",
   "butik": "365discount",
   "enhed": "kg",
   "enhedspris": 75.0,
   "foerst_set": "2026-12-01",
   "fra": "2026-12-03",
   "gram": 200,
-  "id": "HLFKQzt74a4yFjhFgMF1b",
+  "id": "Fwa1iolp6cI1IDKeiZV-g",
   "kilopris": 75.0,
   "maengde": 200,
   "noter": [
+   "max 3 pakker",
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
@@ -189,7 +190,7 @@
   "foerst_set": "2026-11-26",
   "fra": "2026-11-27",
   "gram": 200,
-  "id": "2xiBtW_ahjsagmWtg81H-",
+  "id": "huoyVaO1zg7ylUapZwDMM",
   "kilopris": 84.95,
   "maengde": 200,
   "noter": [
@@ -650,14 +651,14 @@
  },
  "Pepsi Max|Kvickly|2026-12-04|2026-12-10|99.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
+  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
   "butik": "Kvickly",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 12.5,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "gSjjeMyTWhBtGjcu9MjvT",
+  "id": "hTlBO9YxcWa4aofD_jw16",
   "literpris": 12.5,
   "maengde": 33,
   "noter": [],
@@ -786,7 +787,7 @@
   "enhedspris": 8.21,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-01",
-  "id": "CYJP-qZrBXHIKPQcSB0TN",
+  "id": "nqgBbHUGt6r_MIr3taHPi",
   "literpris": 8.21,
   "maengde": 33,
   "noter": [
