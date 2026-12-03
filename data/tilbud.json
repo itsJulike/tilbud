@@ -154,6 +154,32 @@
   "type": "?",
   "vare": "Kærgården Let"
  },
+ "Kærgården Let|Lidl|2026-09-30|2026-12-31|18.95|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g / stk. Pr. kg 94,75",
+  "butik": "Lidl",
+  "enhed": "kg",
+  "enhedspris": 94.75,
+  "foerst_set": "2026-12-03",
+  "fra": "2026-09-30",
+  "gram": 200,
+  "id": "oWB6ZsBsnPDB4loduDg3F",
+  "kilopris": 94.75,
+  "maengde": 200,
+  "noter": [
+   "Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "ARLA Kærgården",
+  "pris": 18.95,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 18.95,
+  "til": "2026-12-31",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Kærgården Let|Løvbjerg|2026-11-27|2026-12-03|16.99|1|200": {
   "antal": 1,
   "beskrivelse": "",
@@ -163,7 +189,7 @@
   "foerst_set": "2026-11-26",
   "fra": "2026-11-27",
   "gram": 200,
-  "id": "huoyVaO1zg7ylUapZwDMM",
+  "id": "2xiBtW_ahjsagmWtg81H-",
   "kilopris": 84.95,
   "maengde": 200,
   "noter": [
@@ -234,14 +260,14 @@
  },
  "Kærgården Let|REMA 1000|2026-12-03|2026-12-05|10.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g 50.00 pr. kg Ved køb af flere end 6 stk. pr. variant pr. dag er prisen op til 24.95 pr. stk.",
+  "beskrivelse": "200 g Ved køb af flere end 6 stk. pr. variant pr. dag er prisen op til 24.95 pr. stk. 50.00 pr. kg",
   "butik": "REMA 1000",
   "enhed": "kg",
   "enhedspris": 50.0,
   "foerst_set": "2026-11-26",
   "fra": "2026-12-03",
   "gram": 200,
-  "id": "Lxf6nbJI6rNWBupxhAxzY",
+  "id": "TAGsn8aRvXq4PMqyYAx12",
   "kilopris": 50.0,
   "maengde": 200,
   "noter": [
@@ -361,6 +387,32 @@
   ],
   "stykpris": 9.95,
   "til": "2026-12-10",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
+ "Kærgården Let|nemlig|2026-11-29|2026-12-05|10.0|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g · Frit valg / Flere varianter · 50,00 kr./kg",
+  "butik": "nemlig",
+  "enhed": "kg",
+  "enhedspris": 50.0,
+  "foerst_set": "2026-12-03",
+  "fra": "2026-11-29",
+  "gram": 200,
+  "id": "gRccifapWg9kji4pWUcua",
+  "kilopris": 50.0,
+  "maengde": 200,
+  "noter": [
+   "„flere varianter“, Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "Kærgården",
+  "pris": 10.0,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 10.0,
+  "til": "2026-12-05",
   "type": "?",
   "vare": "Kærgården Let"
  },
@@ -598,14 +650,14 @@
  },
  "Pepsi Max|Kvickly|2026-12-04|2026-12-10|99.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
+  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
   "butik": "Kvickly",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 12.5,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "hTlBO9YxcWa4aofD_jw16",
+  "id": "gSjjeMyTWhBtGjcu9MjvT",
   "literpris": 12.5,
   "maengde": 33,
   "noter": [],
@@ -708,7 +760,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-11-25",
   "fra": "2026-11-27",
-  "id": "X7j2ClCoXK3j1mgHFU2rI",
+  "id": "wNOcphtDrzBgQ4S5G-ajC",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [
@@ -760,7 +812,7 @@
   "enhedspris": 20.0,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "1iiZULBtqEu4lr-3AfXGp",
+  "id": "DV33q4fvsQoK3dxdFNA91",
   "literpris": 20.0,
   "maengde": 50,
   "noter": [
@@ -788,7 +840,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "ASA6vARaALE9An3_gsbcG",
+  "id": "OSDtZlGO_ugRh1mdxVDRU",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [
@@ -889,14 +941,14 @@
  },
  "Pepsi Max|SuperBrugsen|2026-12-04|2026-12-10|99.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
+  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
   "butik": "SuperBrugsen",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 12.5,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "ZjHwgjrsnHQNhepCAAy4e",
+  "id": "YKugupNNRRBHIYolCry0A",
   "literpris": 12.5,
   "maengde": 33,
   "noter": [],
