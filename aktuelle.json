@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-04T07:03+01:00",
+ "opdateret": "2026-12-04T23:31+01:00",
  "i_dag": "2026-12-04",
  "varer": [
   {
@@ -392,7 +392,7 @@
       "max 6 stk",
       "Kærgården Let ikke nævnt"
      ],
-     "beskrivelse": "Kærgården: 200 g Ved køb af flere end 6 stk. pr. variant pr. dag er prisen op til 24.95 pr. stk. 50.00 pr. kg",
+     "beskrivelse": "Kærgården: 200 g 50.00 pr. kg Ved køb af flere end 6 stk. pr. variant pr. dag er prisen op til 24.95 pr. stk.",
      "gaelder_nu": true,
      "foerst_set": "2026-11-26"
     },

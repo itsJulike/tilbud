@@ -260,14 +260,14 @@
  },
  "Kærgården Let|REMA 1000|2026-12-03|2026-12-05|10.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g Ved køb af flere end 6 stk. pr. variant pr. dag er prisen op til 24.95 pr. stk. 50.00 pr. kg",
+  "beskrivelse": "200 g 50.00 pr. kg Ved køb af flere end 6 stk. pr. variant pr. dag er prisen op til 24.95 pr. stk.",
   "butik": "REMA 1000",
   "enhed": "kg",
   "enhedspris": 50.0,
   "foerst_set": "2026-11-26",
   "fra": "2026-12-03",
   "gram": 200,
-  "id": "TAGsn8aRvXq4PMqyYAx12",
+  "id": "Lxf6nbJI6rNWBupxhAxzY",
   "kilopris": 50.0,
   "maengde": 200,
   "noter": [
