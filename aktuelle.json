@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-03T18:19+01:00",
- "i_dag": "2026-12-03",
+ "opdateret": "2026-12-04T07:03+01:00",
+ "i_dag": "2026-12-04",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -10,70 +10,28 @@
    "alarm_max_pris": null,
    "normal_literpris": 14.9,
    "billigst_nu": {
-    "butik": "Løvbjerg",
-    "pris": 64.99,
+    "butik": "Bilka",
+    "pris": 69.0,
     "antal": 24,
     "cl": 33,
-    "literpris": 8.21,
+    "literpris": 8.71,
     "maengde": 33,
     "enhed": "l",
-    "enhedspris": 8.21,
+    "enhedspris": 8.71,
     "pakning": "24 × 33 cl",
-    "type": "?",
-    "stykpris": 2.71,
-    "fra": "2026-11-27",
-    "til": "2026-12-03",
+    "type": "dåse",
+    "stykpris": 2.88,
+    "fra": "2026-12-04",
+    "til": "2026-12-10",
     "noter": [
-     "antal udregnet fra samlet mængde"
+     "max 6 stk"
     ],
-    "beskrivelse": "Pepsi Max el. Faxe Kondi sodavand: Gælder viste varianter",
+    "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.71",
     "gaelder_nu": true,
-    "foerst_set": "2026-11-25"
+    "foerst_set": "2026-12-02"
    },
-   "antal_nu": 7,
+   "antal_nu": 8,
    "tilbud": [
-    {
-     "butik": "Løvbjerg",
-     "pris": 64.99,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.21,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.21,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 2.71,
-     "fra": "2026-11-27",
-     "til": "2026-12-03",
-     "noter": [
-      "antal udregnet fra samlet mængde"
-     ],
-     "beskrivelse": "Pepsi Max el. Faxe Kondi sodavand: Gælder viste varianter",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-25"
-    },
-    {
-     "butik": "Løvbjerg",
-     "pris": 64.99,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.21,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.21,
-     "pakning": "24 × 33 cl",
-     "type": "flaske",
-     "stykpris": 2.71,
-     "fra": "2026-12-01",
-     "til": "2026-12-03",
-     "noter": [
-      "max 6 kasser"
-     ],
-     "beskrivelse": "Pepsi Max 📦 24 x 33 cl PET-flasker: 🥤🔥 BESTIL OG HENT! – JA TAK PÅ PEPSI MAX ELLER FAXE KONDI ! 🔥🥤 ✔️ DETTE TILBUD FINDES I BUTIKKEN TIL SAMME PRIS ✔️ ♥️OBS DER ER IKKE BLEVET LEVERET PEPSI MAX MED LIME♥️ 😍 Så er det tid til at fylde køleskabet op! 😍 🥤 Pepsi Max el. Faxe kondi 📦 24 x 33 cl PET-flasker ✨ KUN 64,99 KR. PR. KASSE + PANT ✨ 🚨 MAX. 6 KASSER PR. KUNDE 📅 AFHENTNING NU OG SENEST PÅ TORSDAG PÅ TORVET FORAN GRØNTEN♥️ VI SES I LØVBJERG TRØJBORG ♥️",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-02"
-    },
     {
      "butik": "Bilka",
      "pris": 69.0,
@@ -92,7 +50,7 @@
       "max 6 stk"
      ],
      "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.71",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -111,29 +69,8 @@
      "til": "2026-12-17",
      "noter": [],
      "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: 18-24 x 33 cl. Literpris maks. 14,98 + pant. Sælges i hele forpakninger",
-     "gaelder_nu": false,
-     "foerst_set": "2026-12-02"
-    },
-    {
-     "butik": "Løvbjerg",
-     "pris": 79.99,
-     "antal": 20,
-     "cl": 33,
-     "literpris": 12.12,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 12.12,
-     "pakning": "20 × 33 cl",
-     "type": "dåse",
-     "stykpris": 4.0,
-     "fra": "2026-11-27",
-     "til": "2026-12-03",
-     "noter": [
-      "flere pakninger: 6–20 stk"
-     ],
-     "beskrivelse": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster: Udvalgte varianter 33 cl/6/20 ds el. 50 cl/8 ds Pr ltr max 40,40 Excl pant",
      "gaelder_nu": true,
-     "foerst_set": "2026-11-25"
+     "foerst_set": "2026-12-02"
     },
     {
      "butik": "Løvbjerg",
@@ -153,27 +90,8 @@
       "flere pakninger: 6–20 stk"
      ],
      "beskrivelse": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster: Udvalgte varianter 33 cl/6/20 ds/fl el. 50 cl/8 ds Pr ltr max 40,40 Excl pant",
-     "gaelder_nu": false,
-     "foerst_set": "2026-12-02"
-    },
-    {
-     "butik": "Bilka",
-     "pris": 49.0,
-     "antal": 12,
-     "cl": 33,
-     "literpris": 12.37,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 12.37,
-     "pakning": "12 × 33 cl",
-     "type": "?",
-     "stykpris": 4.08,
-     "fra": "2026-11-27",
-     "til": "2026-12-03",
-     "noter": [],
-     "beskrivelse": "Drikkevaremarked: 12x33 cl. Faxe Kondi eller Pepsi Max. 12x33 cl. ds. Royal Classic eller Royal Pilsner. Ekskl. embl. Pr. liter 12.37",
      "gaelder_nu": true,
-     "foerst_set": "2026-11-25"
+     "foerst_set": "2026-12-02"
     },
     {
      "butik": "føtex",
@@ -195,25 +113,6 @@
      "foerst_set": "2026-11-25"
     },
     {
-     "butik": "føtex",
-     "pris": 99.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 12.5,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 12.5,
-     "pakning": "24 × 33 cl",
-     "type": "dåse",
-     "stykpris": 4.12,
-     "fra": "2026-11-27",
-     "til": "2026-12-03",
-     "noter": [],
-     "beskrivelse": "Coca-Cola, Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Flere varianter. Gælder kun lukkede forpakninger. Ekskl. embl. Pr. liter 12,50",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-25"
-    },
-    {
      "butik": "Kvickly",
      "pris": 99.0,
      "antal": 24,
@@ -229,7 +128,7 @@
      "til": "2026-12-10",
      "noter": [],
      "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -247,8 +146,8 @@
      "fra": "2026-12-04",
      "til": "2026-12-10",
      "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
-     "gaelder_nu": false,
+     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -270,7 +169,7 @@
       "„flere varianter“, Pepsi Max ikke nævnt"
      ],
      "beskrivelse": "Pepsi, Faxe kondi, 7-up el. Booster: Flere varianter Energidrikke er ikke egnede for børn 50-150 cl Pr ltr max 20,-",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -293,29 +192,8 @@
       "„flere varianter“, Pepsi Max ikke nævnt"
      ],
      "beskrivelse": "Faxe Kondi Booster, Pepsi eller Faxe Kondi sodavand: Ikke egnet til børn 0,5-1,5 liter. Flere varianter. Ekskl. embl. Pr. liter max. 22,- Max. 12 stk. til denne pris",
-     "gaelder_nu": false,
-     "foerst_set": "2026-12-02"
-    },
-    {
-     "butik": "Brugsen",
-     "pris": 13.0,
-     "antal": 1,
-     "cl": 50,
-     "literpris": 26.0,
-     "maengde": 50,
-     "enhed": "l",
-     "enhedspris": 26.0,
-     "pakning": "50 cl",
-     "type": "?",
-     "stykpris": 13.0,
-     "fra": "2026-11-20",
-     "til": "2026-12-03",
-     "noter": [
-      "flere størrelser: 50 cl–150 cl"
-     ],
-     "beskrivelse": "Faxe Kondi, Booster eller Pepsi Max: Flere varianter. 50-150 cl. Literpris maks. 26,00 + pant.",
      "gaelder_nu": true,
-     "foerst_set": "2026-11-25"
+     "foerst_set": "2026-12-02"
     }
    ]
   },
@@ -327,27 +205,27 @@
    "alarm_max_pris": 15.0,
    "normal_literpris": null,
    "billigst_nu": {
-    "butik": "nemlig",
-    "pris": 10.0,
+    "butik": "Bilka",
+    "pris": 8.95,
     "antal": 1,
     "gram": 200,
-    "kilopris": 50.0,
+    "kilopris": 44.75,
     "maengde": 200,
     "enhed": "kg",
-    "enhedspris": 50.0,
+    "enhedspris": 44.75,
     "pakning": "200 g",
     "type": "?",
-    "stykpris": 10.0,
-    "fra": "2026-11-29",
-    "til": "2026-12-05",
+    "stykpris": 8.95,
+    "fra": "2026-12-04",
+    "til": "2026-12-10",
     "noter": [
-     "„flere varianter“, Kærgården Let ikke nævnt"
+     "max 6 stk"
     ],
-    "beskrivelse": "Kærgården: 200 g · Frit valg / Flere varianter · 50,00 kr./kg",
+    "beskrivelse": "Kærgården orginal eller let: 200 g. Pr. kg 44,75 FRIT VALG MAX. 6 STK. PR. VARIANT TIL DENNE PRIS",
     "gaelder_nu": true,
-    "foerst_set": "2026-12-03"
+    "foerst_set": "2026-12-02"
    },
-   "antal_nu": 9,
+   "antal_nu": 12,
    "tilbud": [
     {
      "butik": "Bilka",
@@ -367,7 +245,7 @@
       "max 6 stk"
      ],
      "beskrivelse": "Kærgården orginal eller let: 200 g. Pr. kg 44,75 FRIT VALG MAX. 6 STK. PR. VARIANT TIL DENNE PRIS",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -388,7 +266,7 @@
       "max 4 stk"
      ],
      "beskrivelse": "KÆRGÅRDEN: Original eller Let. 200 g. Kg pris 44,75. Max. 4 stk. pr. kunde pr. dag. Herefter er prisen 23,95 pr. stk.",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -409,7 +287,7 @@
       "max 3 stk"
      ],
      "beskrivelse": "Kærgården: Original eller Let. 200 g. Kg pris 49,75. Max. 3 stk. pr. kunde pr. dag. Herefter er prisen 24,95 pr. stk",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -430,7 +308,7 @@
       "max 3 stk"
      ],
      "beskrivelse": "Kærgården: Original eller Let. 200 g. Kg pris 49,75. Max. 3 stk. pr. kunde pr. dag. Herefter er prisen 24,95 pr. stk.",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -451,7 +329,7 @@
       "max 6 stk"
      ],
      "beskrivelse": "Kærgården smørbar: 200 g. Original eller let. Pr. kg 49,75 Max. 6 stk til denne pris",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
     {
@@ -533,54 +411,11 @@
      "fra": "2026-12-03",
      "til": "2026-12-09",
      "noter": [
-      "max 3 pakker",
       "Kærgården Let ikke nævnt"
      ],
-     "beskrivelse": "Kærgården smørbar: Maks. 3 pakker pr. kunde 200 g Kg-pris 75,00. 1 pakke.",
+     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 75,00. 1 pakke",
      "gaelder_nu": true,
      "foerst_set": "2026-12-01"
-    },
-    {
-     "butik": "Brugsen",
-     "pris": 16.0,
-     "antal": 1,
-     "gram": 200,
-     "kilopris": 80.0,
-     "maengde": 200,
-     "enhed": "kg",
-     "enhedspris": 80.0,
-     "pakning": "200 g",
-     "type": "?",
-     "stykpris": 16.0,
-     "fra": "2026-11-20",
-     "til": "2026-12-03",
-     "noter": [
-      "Kærgården Let ikke nævnt"
-     ],
-     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 80,00. 1 pakke",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-26"
-    },
-    {
-     "butik": "Løvbjerg",
-     "pris": 16.99,
-     "antal": 1,
-     "gram": 200,
-     "kilopris": 84.95,
-     "maengde": 200,
-     "enhed": "kg",
-     "enhedspris": 84.95,
-     "pakning": "200 g",
-     "type": "?",
-     "stykpris": 16.99,
-     "fra": "2026-11-27",
-     "til": "2026-12-03",
-     "noter": [
-      "Kærgården Let ikke nævnt"
-     ],
-     "beskrivelse": "Kærgården smør: ",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-26"
     },
     {
      "butik": "LET-KØB",
