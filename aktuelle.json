@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T15:29+01:00",
+ "opdateret": "2026-12-06T23:23+01:00",
  "i_dag": "2026-12-06",
  "varer": [
   {
@@ -146,7 +146,7 @@
      "fra": "2026-12-04",
      "til": "2026-12-10",
      "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
      "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
@@ -347,9 +347,10 @@
      "fra": "2026-12-03",
      "til": "2026-12-09",
      "noter": [
+      "max 3 pakker",
       "Kærgården Let ikke nævnt"
      ],
-     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 75,00. 1 pakke",
+     "beskrivelse": "Kærgården smørbar: Maks. 3 pakker pr. kunde 200 g Kg-pris 75,00. 1 pakke.",
      "gaelder_nu": true,
      "foerst_set": "2026-12-01"
     },

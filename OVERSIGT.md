@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 06/12/2026 kl. 15:29. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 06/12/2026 kl. 23:23. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -74,7 +74,7 @@ _Ingen kendte endnu._
 | **49,75** | 9,95 | Min Købmand | 9,95 | 200 g | ? | fre 4/12 – tor 10/12 | max 3 stk |
 | **49,75** | 9,95 | SPAR | 9,95 | 200 g | ? | fre 4/12 – tor 10/12 | max 3 stk |
 | **49,75** | 9,95 | føtex | 9,95 | 200 g | ? | fre 4/12 – tor 10/12 | max 6 stk |
-| **75,00** | 15,00 | 365discount | 15,00 | 200 g | ? | tor 3/12 – ons 9/12 | Kærgården Let ikke nævnt |
+| **75,00** | 15,00 | 365discount | 15,00 | 200 g | ? | tor 3/12 – ons 9/12 | max 3 pakker, Kærgården Let ikke nævnt |
 | **90,00** | 18,00 | LET-KØB | 18,00 | 200 g | ? | man 30/11 – søn 13/12 |  |
 | **94,75** | 18,95 | Lidl | 18,95 | 200 g | ? | søn 3/5 – tor 31/12 | Kærgården Let ikke nævnt |
 | **94,75** | 18,95 | Lidl | 18,95 | 200 g | ? | ons 30/9 – tor 31/12 | Kærgården Let ikke nævnt |
