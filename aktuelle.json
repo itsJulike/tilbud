@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-06T23:23+01:00",
- "i_dag": "2026-12-06",
+ "opdateret": "2026-12-07T18:11+01:00",
+ "i_dag": "2026-12-07",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -52,6 +52,48 @@
      "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.71",
      "gaelder_nu": true,
      "foerst_set": "2026-12-02"
+    },
+    {
+     "butik": "REMA 1000",
+     "pris": 3.0,
+     "antal": 1,
+     "cl": 33,
+     "literpris": 9.09,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 9.09,
+     "pakning": "33 cl",
+     "type": "?",
+     "stykpris": 3.0,
+     "fra": "2026-12-13",
+     "til": "2026-12-19",
+     "noter": [
+      "max 72 stk"
+     ],
+     "beskrivelse": "Pepsi Max eller Faxe Kondi: 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-07"
+    },
+    {
+     "butik": "REMA 1000",
+     "pris": 72.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 9.09,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 9.09,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 3.0,
+     "fra": "2026-12-13",
+     "til": "2026-12-19",
+     "noter": [
+      "max 72 stk"
+     ],
+     "beskrivelse": "Pepsi Max eller Faxe Kondi: Kasse med 24 stk. 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-07"
     },
     {
      "butik": "Brugsen",
@@ -347,10 +389,9 @@
      "fra": "2026-12-03",
      "til": "2026-12-09",
      "noter": [
-      "max 3 pakker",
       "Kærgården Let ikke nævnt"
      ],
-     "beskrivelse": "Kærgården smørbar: Maks. 3 pakker pr. kunde 200 g Kg-pris 75,00. 1 pakke.",
+     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 75,00. 1 pakke",
      "gaelder_nu": true,
      "foerst_set": "2026-12-01"
     },

@@ -1,18 +1,17 @@
 {
  "Kærgården Let|365discount|2026-12-03|2026-12-09|15.0|1|200": {
   "antal": 1,
-  "beskrivelse": "Maks. 3 pakker pr. kunde 200 g Kg-pris 75,00. 1 pakke.",
+  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
   "butik": "365discount",
   "enhed": "kg",
   "enhedspris": 75.0,
   "foerst_set": "2026-12-01",
   "fra": "2026-12-03",
   "gram": 200,
-  "id": "Fwa1iolp6cI1IDKeiZV-g",
+  "id": "HLFKQzt74a4yFjhFgMF1b",
   "kilopris": 75.0,
   "maengde": 200,
   "noter": [
-   "max 3 pakker",
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
@@ -841,7 +840,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "ASA6vARaALE9An3_gsbcG",
+  "id": "OSDtZlGO_ugRh1mdxVDRU",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [
@@ -909,6 +908,58 @@
   ],
   "stykpris": 3.12,
   "til": "2026-11-27",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|REMA 1000|2026-12-13|2026-12-19|3.0|1|33": {
+  "antal": 1,
+  "beskrivelse": "33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
+  "butik": "REMA 1000",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 9.09,
+  "foerst_set": "2026-12-07",
+  "fra": "2026-12-13",
+  "id": "0zvj9DwKeePvNz8DkrVUw",
+  "literpris": 9.09,
+  "maengde": 33,
+  "noter": [
+   "max 72 stk"
+  ],
+  "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pris": 3.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 3.0,
+  "til": "2026-12-19",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|REMA 1000|2026-12-13|2026-12-19|72.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "Kasse med 24 stk. 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
+  "butik": "REMA 1000",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 9.09,
+  "foerst_set": "2026-12-07",
+  "fra": "2026-12-13",
+  "id": "s4dfO-mlfTHvMRxVzFObJ",
+  "literpris": 9.09,
+  "maengde": 33,
+  "noter": [
+   "max 72 stk"
+  ],
+  "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pris": 72.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 3.0,
+  "til": "2026-12-19",
   "type": "?",
   "vare": "Pepsi Max"
  },
