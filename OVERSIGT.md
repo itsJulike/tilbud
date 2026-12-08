@@ -1,17 +1,17 @@
 # Tilbud
 
-Opdateret 08/12/2026 kl. 05:24. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 08/12/2026 kl. 17:51. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
-> **Billigst lige nu:** 8,71 kr/l (2,88 kr/stk) hos Bilka – 24 × 33 cl for 69,00 kr, fre 4/12 – tor 10/12
+> **Billigst lige nu:** 8,21 kr/l (2,71 kr/stk) hos Løvbjerg – 24 × 33 cl for 64,99 kr, tir 8/12 – ons 9/12
 
 ### Dag for dag
 
 | Dag | Billigst | Kr/l | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| tir 8/12 | Bilka | **8,71** | 2,88 | 24 × 33 cl | Brugsen 11,24 kr/l (24 × 33 cl) |
-| ons 9/12 | Bilka | **8,71** | 2,88 | 24 × 33 cl | Brugsen 11,24 kr/l (24 × 33 cl) |
+| tir 8/12 | Løvbjerg | **8,21** | 2,71 | 24 × 33 cl | Bilka 8,71 kr/l (24 × 33 cl) |
+| ons 9/12 | Løvbjerg | **8,21** | 2,71 | 24 × 33 cl | Bilka 8,71 kr/l (24 × 33 cl) |
 | tor 10/12 | Bilka | **8,71** | 2,88 | 24 × 33 cl | 365discount 9,97 kr/l (24 × 33 cl) |
 | fre 11/12 | 365discount | **9,97** | 3,29 | 24 × 33 cl | Brugsen 11,24 kr/l (24 × 33 cl) |
 | lør 12/12 | 365discount | **9,97** | 3,29 | 24 × 33 cl | Brugsen 11,24 kr/l (24 × 33 cl) |
@@ -29,6 +29,7 @@ Opdateret 08/12/2026 kl. 05:24. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Kr/l | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
+| **8,21** | 2,71 | Løvbjerg | 64,99 | 24 × 33 cl | flaske | tir 8/12 – ons 9/12 | max 4 kasser |
 | **8,71** | 2,88 | Bilka | 69,00 | 24 × 33 cl | dåse | fre 4/12 – tor 10/12 | max 6 stk |
 | **11,24** | 3,71 | Brugsen | 89,00 | 24 × 33 cl | ? | fre 4/12 – tor 17/12 |  |
 | **12,12** | 4,00 | Løvbjerg | 79,99 | 20 × 33 cl | flaske | fre 4/12 – tor 10/12 | flere pakninger: 6–20 stk |
