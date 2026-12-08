@@ -492,6 +492,30 @@
   "type": "?",
   "vare": "Pepsi Max"
  },
+ "Pepsi Max|365discount|2026-12-10|2026-12-16|79.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "Sælges i hele forpakninger 24 x 33 cl. Literpris 9,97 + pant. 1 pakke.",
+  "butik": "365discount",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 9.97,
+  "foerst_set": "2026-12-08",
+  "fra": "2026-12-10",
+  "id": "MFcebx2C67dkQkUHwDdJB",
+  "literpris": 9.97,
+  "maengde": 33,
+  "noter": [],
+  "overskrift": "Faxe Kondi eller Pepsi Max",
+  "pris": 79.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 3.29,
+  "til": "2026-12-16",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
  "Pepsi Max|Bilka|2026-11-20|2026-11-26|10.0|1|50": {
   "antal": 1,
   "beskrivelse": "0,5-1,5 liter. Flere varianter. Ekskl. embl. Pr. liter max. 20.- Ikke egnet til børn",
@@ -812,7 +836,7 @@
   "enhedspris": 20.0,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "DV33q4fvsQoK3dxdFNA91",
+  "id": "1iiZULBtqEu4lr-3AfXGp",
   "literpris": 20.0,
   "maengde": 50,
   "noter": [
@@ -993,14 +1017,14 @@
  },
  "Pepsi Max|SuperBrugsen|2026-12-04|2026-12-10|99.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
+  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
   "butik": "SuperBrugsen",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 12.5,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "ZjHwgjrsnHQNhepCAAy4e",
+  "id": "YKugupNNRRBHIYolCry0A",
   "literpris": 12.5,
   "maengde": 33,
   "noter": [],

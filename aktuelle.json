@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-07T18:11+01:00",
- "i_dag": "2026-12-07",
+ "opdateret": "2026-12-08T05:24+01:00",
+ "i_dag": "2026-12-08",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -96,6 +96,25 @@
      "foerst_set": "2026-12-07"
     },
     {
+     "butik": "365discount",
+     "pris": 79.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 9.97,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 9.97,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 3.29,
+     "fra": "2026-12-10",
+     "til": "2026-12-16",
+     "noter": [],
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Sælges i hele forpakninger 24 x 33 cl. Literpris 9,97 + pant. 1 pakke.",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-08"
+    },
+    {
      "butik": "Brugsen",
      "pris": 89.0,
      "antal": 24,
@@ -188,7 +207,7 @@
      "fra": "2026-12-04",
      "til": "2026-12-10",
      "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
      "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
