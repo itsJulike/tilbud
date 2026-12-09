@@ -104,6 +104,32 @@
   "type": "?",
   "vare": "Kærgården Let"
  },
+ "Kærgården Let|Kvickly|2026-12-11|2026-12-17|15.0|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
+  "butik": "Kvickly",
+  "enhed": "kg",
+  "enhedspris": 75.0,
+  "foerst_set": "2026-12-09",
+  "fra": "2026-12-11",
+  "gram": 200,
+  "id": "ZfcMEtT33ML0VFbNWbK1X",
+  "kilopris": 75.0,
+  "maengde": 200,
+  "noter": [
+   "Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "Kærgården smørbar",
+  "pris": 15.0,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 15.0,
+  "til": "2026-12-17",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Kærgården Let|LET-KØB|2026-11-30|2026-12-13|18.0|1|200": {
   "antal": 1,
   "beskrivelse": "Original eller Let. 200 g. Kg pris 90,00 Pr. stk.",
@@ -335,6 +361,32 @@
   ],
   "stykpris": 12.0,
   "til": "2026-11-26",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
+ "Kærgården Let|SuperBrugsen|2026-12-11|2026-12-17|15.0|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
+  "butik": "SuperBrugsen",
+  "enhed": "kg",
+  "enhedspris": 75.0,
+  "foerst_set": "2026-12-09",
+  "fra": "2026-12-11",
+  "gram": 200,
+  "id": "DfSzXaGOQVW6MRTEThWpU",
+  "kilopris": 75.0,
+  "maengde": 200,
+  "noter": [
+   "Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "Kærgården smørbar",
+  "pris": 15.0,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 15.0,
+  "til": "2026-12-17",
   "type": "?",
   "vare": "Kærgården Let"
  },
@@ -621,6 +673,30 @@
   "type": "dåse",
   "vare": "Pepsi Max"
  },
+ "Pepsi Max|Bilka|2026-12-11|2026-12-17|49.0|12|33": {
+  "antal": 12,
+  "beskrivelse": "12x33 cl. Faxe Kondi eller Pepsi Max. 12x33 cl. ds. Royal Classic eller Royal Pilsner. Ekskl. embl. Pr. liter 12.37",
+  "butik": "Bilka",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 12.37,
+  "foerst_set": "2026-12-09",
+  "fra": "2026-12-11",
+  "id": "jSI-8V9H_IVoz0dN_UIdx",
+  "literpris": 12.37,
+  "maengde": 33,
+  "noter": [],
+  "overskrift": "Drikkevaremarked",
+  "pris": 49.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 4.08,
+  "til": "2026-12-17",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
  "Pepsi Max|Brugsen|2026-11-20|2026-12-03|13.0|1|50": {
   "antal": 1,
   "beskrivelse": "Flere varianter. 50-150 cl. Literpris maks. 26,00 + pant.",
@@ -836,7 +912,7 @@
   "enhedspris": 20.0,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "1iiZULBtqEu4lr-3AfXGp",
+  "id": "DV33q4fvsQoK3dxdFNA91",
   "literpris": 20.0,
   "maengde": 50,
   "noter": [
@@ -905,6 +981,58 @@
   "stykpris": 2.71,
   "til": "2026-12-09",
   "type": "flaske",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|Løvbjerg|2026-12-11|2026-12-17|69.99|24|33": {
+  "antal": 24,
+  "beskrivelse": "Flere varianter 33 cl/24 ds Pr ltr 8,84",
+  "butik": "Løvbjerg",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.84,
+  "foerst_set": "2026-12-09",
+  "fra": "2026-12-11",
+  "id": "F4N7XgZQGFBespSOe_3jr",
+  "literpris": 8.84,
+  "maengde": 33,
+  "noter": [
+   "antal udregnet fra samlet mængde"
+  ],
+  "overskrift": "Pepsi Max el. Faxe Kondi sodavand",
+  "pris": 69.99,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.92,
+  "til": "2026-12-17",
+  "type": "dåse",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|Løvbjerg|2026-12-11|2026-12-17|79.99|20|33": {
+  "antal": 20,
+  "beskrivelse": "Udvalgte varianter 33 cl/6/20 ds el. 50 cl/8 ds Pr ltr max 40,40 Excl pant",
+  "butik": "Løvbjerg",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 12.12,
+  "foerst_set": "2026-12-09",
+  "fra": "2026-12-11",
+  "id": "hk1S36F_BNmasEbY8I9dS",
+  "literpris": 12.12,
+  "maengde": 33,
+  "noter": [
+   "flere pakninger: 6–20 stk"
+  ],
+  "overskrift": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster",
+  "pris": 79.99,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 4.0,
+  "til": "2026-12-17",
+  "type": "dåse",
   "vare": "Pepsi Max"
  },
  "Pepsi Max|MENY|2026-11-20|2026-11-26|69.95|24|33": {
@@ -1043,14 +1171,14 @@
  },
  "Pepsi Max|SuperBrugsen|2026-12-04|2026-12-10|99.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke",
+  "beskrivelse": "Flere varianter. 18-24 x 33 cl. Literpris maks. 16,67 + pant. 1 pakke. Sælges i hele forpakninger",
   "butik": "SuperBrugsen",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 12.5,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "ZjHwgjrsnHQNhepCAAy4e",
+  "id": "YKugupNNRRBHIYolCry0A",
   "literpris": 12.5,
   "maengde": 33,
   "noter": [],
