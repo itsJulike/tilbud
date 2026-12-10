@@ -106,14 +106,14 @@
  },
  "Kærgården Let|Kvickly|2026-12-11|2026-12-17|15.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
+  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke.",
   "butik": "Kvickly",
   "enhed": "kg",
   "enhedspris": 75.0,
   "foerst_set": "2026-12-09",
   "fra": "2026-12-11",
   "gram": 200,
-  "id": "ZfcMEtT33ML0VFbNWbK1X",
+  "id": "GQ_csWRom8TUEkImQkZWk",
   "kilopris": 75.0,
   "maengde": 200,
   "noter": [
@@ -1043,7 +1043,7 @@
   "enhedspris": 20.0,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "DV33q4fvsQoK3dxdFNA91",
+  "id": "1iiZULBtqEu4lr-3AfXGp",
   "literpris": 20.0,
   "maengde": 50,
   "noter": [
@@ -1071,7 +1071,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-12-02",
   "fra": "2026-12-04",
-  "id": "OSDtZlGO_ugRh1mdxVDRU",
+  "id": "ASA6vARaALE9An3_gsbcG",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [
