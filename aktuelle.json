@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-09T20:04+01:00",
- "i_dag": "2026-12-09",
+ "opdateret": "2026-12-10T06:43+01:00",
+ "i_dag": "2026-12-10",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -10,49 +10,28 @@
    "alarm_max_pris": null,
    "normal_literpris": 14.9,
    "billigst_nu": {
-    "butik": "Løvbjerg",
-    "pris": 64.99,
+    "butik": "Bilka",
+    "pris": 69.0,
     "antal": 24,
     "cl": 33,
-    "literpris": 8.21,
+    "literpris": 8.71,
     "maengde": 33,
     "enhed": "l",
-    "enhedspris": 8.21,
+    "enhedspris": 8.71,
     "pakning": "24 × 33 cl",
-    "type": "flaske",
-    "stykpris": 2.71,
-    "fra": "2026-12-08",
-    "til": "2026-12-09",
+    "type": "dåse",
+    "stykpris": 2.88,
+    "fra": "2026-12-04",
+    "til": "2026-12-10",
     "noter": [
-     "max 4 kasser"
+     "max 6 stk"
     ],
-    "beskrivelse": "PEPSI MAX 24 x 33 cl. PET-flasker: 🚨🔥 JA TAK – PALLESALG 🔥🚨 💙 PEPSI MAX TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til jul og nytår! 🎄🎉 Vi har et knaldgodt tilbud på Pepsi Max – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING TIRSDAG OG ONSDAG SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
+    "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.71",
     "gaelder_nu": true,
-    "foerst_set": "2026-12-08"
+    "foerst_set": "2026-12-02"
    },
    "antal_nu": 10,
    "tilbud": [
-    {
-     "butik": "Løvbjerg",
-     "pris": 64.99,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.21,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.21,
-     "pakning": "24 × 33 cl",
-     "type": "flaske",
-     "stykpris": 2.71,
-     "fra": "2026-12-08",
-     "til": "2026-12-09",
-     "noter": [
-      "max 4 kasser"
-     ],
-     "beskrivelse": "PEPSI MAX 24 x 33 cl. PET-flasker: 🚨🔥 JA TAK – PALLESALG 🔥🚨 💙 PEPSI MAX TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til jul og nytår! 🎄🎉 Vi har et knaldgodt tilbud på Pepsi Max – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING TIRSDAG OG ONSDAG SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-08"
-    },
     {
      "butik": "Bilka",
      "pris": 69.0,
@@ -174,8 +153,8 @@
      "fra": "2026-12-10",
      "til": "2026-12-16",
      "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max*: 24 x 33 cl. Literpris 9,97 + pant. 1 pakke",
-     "gaelder_nu": false,
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Sælges i hele forpakninger 24 x 33 cl. Literpris 9,97 + pant. 1 pakke.",
+     "gaelder_nu": true,
      "foerst_set": "2026-12-08"
     },
     {
@@ -303,25 +282,6 @@
      "foerst_set": "2026-12-09"
     },
     {
-     "butik": "føtex",
-     "pris": 49.0,
-     "antal": 12,
-     "cl": 33,
-     "literpris": 12.37,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 12.37,
-     "pakning": "12 × 33 cl",
-     "type": "flaske",
-     "stykpris": 4.08,
-     "fra": "2026-12-01",
-     "til": "2026-12-31",
-     "noter": [],
-     "beskrivelse": "Øl eller sodavandsmarked: 12x33 cl. Pet. Faxe Kondi eller Pepsi Max. 12x33 cl. ds. Royal Pilsner eller Classic. Ekskl. embl. Gælder kun lukkede forpakninger. Pr. liter 12,37",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-25"
-    },
-    {
      "butik": "Netto",
      "pris": 49.0,
      "antal": 12,
@@ -339,6 +299,25 @@
      "beskrivelse": "Øl eller sodavand: 12 x 33 cl. fl. Faxe Kondi eller Pepsi Max. 12 x 33 cl. ds. Royal Pilsner eller Classic. + pant. Pr. liter 12,37. PRISEN GÆLDER KUN VED KØB AF HELE FORPAKNINGER. PRISEN GÆLDER HELE DECEMBER",
      "gaelder_nu": true,
      "foerst_set": "2026-12-09"
+    },
+    {
+     "butik": "føtex",
+     "pris": 49.0,
+     "antal": 12,
+     "cl": 33,
+     "literpris": 12.37,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 12.37,
+     "pakning": "12 × 33 cl",
+     "type": "flaske",
+     "stykpris": 4.08,
+     "fra": "2026-12-01",
+     "til": "2026-12-31",
+     "noter": [],
+     "beskrivelse": "Øl eller sodavandsmarked: 12x33 cl. Pet. Faxe Kondi eller Pepsi Max. 12x33 cl. ds. Royal Pilsner eller Classic. Ekskl. embl. Gælder kun lukkede forpakninger. Pr. liter 12,37",
+     "gaelder_nu": true,
+     "foerst_set": "2026-11-25"
     },
     {
      "butik": "Bilka",
@@ -472,7 +451,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-02"
    },
-   "antal_nu": 9,
+   "antal_nu": 8,
    "tilbud": [
     {
      "butik": "Netto",
@@ -684,27 +663,6 @@
      "beskrivelse": "Kærgården økologisk smørbar eller Arla ØKO økologisk smør: Max. 6 stk. pr. variant til denne pris 200 g. Pr. kg 60,-",
      "gaelder_nu": false,
      "foerst_set": "2026-12-09"
-    },
-    {
-     "butik": "365discount",
-     "pris": 15.0,
-     "antal": 1,
-     "gram": 200,
-     "kilopris": 75.0,
-     "maengde": 200,
-     "enhed": "kg",
-     "enhedspris": 75.0,
-     "pakning": "200 g",
-     "type": "?",
-     "stykpris": 15.0,
-     "fra": "2026-12-03",
-     "til": "2026-12-09",
-     "noter": [
-      "Kærgården Let ikke nævnt"
-     ],
-     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 75,00. 1 pakke",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-01"
     },
     {
      "butik": "Kvickly",
