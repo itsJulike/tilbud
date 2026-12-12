@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 12/12/2026 kl. 08:44. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 12/12/2026 kl. 21:51. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
