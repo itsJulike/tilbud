@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-11T23:04+01:00",
- "i_dag": "2026-12-11",
+ "opdateret": "2026-12-12T08:44+01:00",
+ "i_dag": "2026-12-12",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -171,7 +171,7 @@
      "fra": "2026-12-04",
      "til": "2026-12-17",
      "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: 18-24 x 33 cl. Literpris maks. 14,98 + pant. Sælges i hele forpakninger",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl: 18-24 x 33 cl. Literpris maks. 14,98 + pant. 1 pakke",
      "gaelder_nu": true,
      "foerst_set": "2026-12-02"
     },
@@ -307,27 +307,27 @@
    "alarm_max_pris": 15.0,
    "normal_literpris": null,
    "billigst_nu": {
-    "butik": "MENY",
-    "pris": 8.95,
+    "butik": "Netto",
+    "pris": 7.5,
     "antal": 1,
     "gram": 200,
-    "kilopris": 44.75,
+    "kilopris": 37.5,
     "maengde": 200,
     "enhed": "kg",
-    "enhedspris": 44.75,
+    "enhedspris": 37.5,
     "pakning": "200 g",
     "type": "?",
-    "stykpris": 8.95,
-    "fra": "2026-12-11",
-    "til": "2026-12-17",
+    "stykpris": 7.5,
+    "fra": "2026-12-12",
+    "til": "2026-12-18",
     "noter": [
-     "max 4 stk"
+     "max 6 stk"
     ],
-    "beskrivelse": "KÆRGÅRDEN: Original eller Let. 200 g. Kg pris 44,75. Max. 4 stk. pr. kunde pr. dag. Herefter er prisen 23,95 pr. stk.",
+    "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
     "gaelder_nu": true,
     "foerst_set": "2026-12-09"
    },
-   "antal_nu": 9,
+   "antal_nu": 10,
    "tilbud": [
     {
      "butik": "Netto",
@@ -347,7 +347,7 @@
       "max 6 stk"
      ],
      "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-09"
     },
     {
