@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-13T21:01+01:00",
- "i_dag": "2026-12-13",
+ "opdateret": "2026-12-14T06:41+01:00",
+ "i_dag": "2026-12-14",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -327,7 +327,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-09"
    },
-   "antal_nu": 10,
+   "antal_nu": 9,
    "tilbud": [
     {
      "butik": "Netto",
@@ -476,25 +476,6 @@
      "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 75,00. 1 pakke.",
      "gaelder_nu": true,
      "foerst_set": "2026-12-09"
-    },
-    {
-     "butik": "LET-KØB",
-     "pris": 18.0,
-     "antal": 1,
-     "gram": 200,
-     "kilopris": 90.0,
-     "maengde": 200,
-     "enhed": "kg",
-     "enhedspris": 90.0,
-     "pakning": "200 g",
-     "type": "?",
-     "stykpris": 18.0,
-     "fra": "2026-11-30",
-     "til": "2026-12-13",
-     "noter": [],
-     "beskrivelse": "Kærgården: Original eller Let. 200 g. Kg pris 90,00 Pr. stk.",
-     "gaelder_nu": true,
-     "foerst_set": "2026-11-27"
     },
     {
      "butik": "Lidl",
