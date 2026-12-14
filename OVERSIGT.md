@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 14/12/2026 kl. 06:41. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 14/12/2026 kl. 23:52. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -16,10 +16,10 @@ Opdateret 14/12/2026 kl. 06:41. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | tor 17/12 | Min Købmand | **8,71** | 2,88 | 24 × 33 cl | Løvbjerg 8,84 kr/l (24 × 33 cl) |
 | fre 18/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
 | lør 19/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
-| søn 20/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
-| man 21/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
-| tir 22/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
-| ons 23/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
+| søn 20/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
+| man 21/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
+| tir 22/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
+| ons 23/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
 | tor 24/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
 | fre 25/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
 | lør 26/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
@@ -45,7 +45,10 @@ Opdateret 14/12/2026 kl. 06:41. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 ### Kommende
 
-_Ingen kendte endnu._
+| Kr/l | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
+|---:|---:|---|---:|---|:-:|---|---|
+| **9,09** | 3,00 | REMA 1000 | 3,00 | 33 cl | ? | søn 20/12 – ons 23/12 | max 72 stk |
+| **9,09** | 3,00 | REMA 1000 | 72,00 | 24 × 33 cl | ? | søn 20/12 – ons 23/12 | max 72 stk |
 
 ## 🧈 Kærgården Let
 
@@ -59,8 +62,8 @@ _Ingen kendte endnu._
 | tir 15/12 | Netto | **37,50** | 7,50 | 200 g | MENY 44,75 kr/kg (200 g) |
 | ons 16/12 | Netto | **37,50** | 7,50 | 200 g | MENY 44,75 kr/kg (200 g) |
 | tor 17/12 | Netto | **37,50** | 7,50 | 200 g | MENY 44,75 kr/kg (200 g) |
-| fre 18/12 | Netto | **37,50** | 7,50 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| lør 19/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| fre 18/12 | Netto | **37,50** | 7,50 | 200 g | nemlig 60,00 kr/kg (200 g) |
+| lør 19/12 | nemlig | **60,00** | 12,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | søn 20/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | man 21/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | tir 22/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
@@ -79,6 +82,7 @@ _Ingen kendte endnu._
 | **49,75** | 9,95 | Min Købmand | 9,95 | 200 g | ? | fre 11/12 – tor 17/12 | max 3 stk |
 | **49,75** | 9,95 | SPAR | 9,95 | 200 g | ? | fre 11/12 – tor 17/12 | max 3 stk |
 | **60,00** | 12,00 | føtex | 12,00 | 200 g | ? | fre 11/12 – tor 17/12 | max 6 stk, Kærgården Let ikke nævnt |
+| **60,00** | 12,00 | nemlig | 12,00 | 200 g | ? | man 14/12 – lør 19/12 | Kærgården Let ikke nævnt |
 | **75,00** | 15,00 | Kvickly | 15,00 | 200 g | ? | fre 11/12 – tor 17/12 | Kærgården Let ikke nævnt |
 | **75,00** | 15,00 | SuperBrugsen | 15,00 | 200 g | ? | fre 11/12 – tor 17/12 | Kærgården Let ikke nævnt |
 | **94,75** | 18,95 | Lidl | 18,95 | 200 g | ? | søn 3/5 – tor 31/12 | Kærgården Let ikke nævnt |

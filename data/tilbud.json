@@ -106,14 +106,14 @@
  },
  "Kærgården Let|Kvickly|2026-12-11|2026-12-17|15.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
+  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke.",
   "butik": "Kvickly",
   "enhed": "kg",
   "enhedspris": 75.0,
   "foerst_set": "2026-12-09",
   "fra": "2026-12-11",
   "gram": 200,
-  "id": "ZfcMEtT33ML0VFbNWbK1X",
+  "id": "GQ_csWRom8TUEkImQkZWk",
   "kilopris": 75.0,
   "maengde": 200,
   "noter": [
@@ -470,14 +470,14 @@
  },
  "Kærgården Let|SuperBrugsen|2026-12-11|2026-12-17|15.0|1|200": {
   "antal": 1,
-  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke.",
+  "beskrivelse": "200 g. Kg-pris 75,00. 1 pakke",
   "butik": "SuperBrugsen",
   "enhed": "kg",
   "enhedspris": 75.0,
   "foerst_set": "2026-12-09",
   "fra": "2026-12-11",
   "gram": 200,
-  "id": "1NFovCu8DG4fvmVURPVng",
+  "id": "DfSzXaGOQVW6MRTEThWpU",
   "kilopris": 75.0,
   "maengde": 200,
   "noter": [
@@ -625,6 +625,32 @@
   "type": "?",
   "vare": "Kærgården Let"
  },
+ "Kærgården Let|nemlig|2026-12-14|2026-12-19|12.0|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g · 60,00 kr./kg",
+  "butik": "nemlig",
+  "enhed": "kg",
+  "enhedspris": 60.0,
+  "foerst_set": "2026-12-14",
+  "fra": "2026-12-14",
+  "gram": 200,
+  "id": "Kqm1x1WJKbm1-zVsiXILb",
+  "kilopris": 60.0,
+  "maengde": 200,
+  "noter": [
+   "Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "Smørbar øko. fra Kærgården",
+  "pris": 12.0,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 12.0,
+  "til": "2026-12-19",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Pepsi Max|365discount|2026-11-19|2026-11-25|89.0|24|33": {
   "antal": 24,
   "beskrivelse": "24 x 33 cl. Literpris 11,24 + pant. 1 pakke",
@@ -677,18 +703,18 @@
  },
  "Pepsi Max|365discount|2026-12-10|2026-12-16|79.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Sælges i hele forpakninger 24 x 33 cl. Literpris 9,97 + pant. 1 pakke.",
+  "beskrivelse": "24 x 33 cl. Literpris 9,97 + pant. 1 pakke",
   "butik": "365discount",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 9.97,
   "foerst_set": "2026-12-08",
   "fra": "2026-12-10",
-  "id": "MFcebx2C67dkQkUHwDdJB",
+  "id": "GzaP1sV0dldtPpeSeK6IG",
   "literpris": 9.97,
   "maengde": 33,
   "noter": [],
-  "overskrift": "Faxe Kondi eller Pepsi Max",
+  "overskrift": "Faxe Kondi eller Pepsi Max*",
   "pris": 79.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1149,7 +1175,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-12-09",
   "fra": "2026-12-11",
-  "id": "hk1S36F_BNmasEbY8I9dS",
+  "id": "7rhD3qPDINqgmSmJoVFkN",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [
@@ -1347,6 +1373,58 @@
   ],
   "stykpris": 3.0,
   "til": "2026-12-19",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|REMA 1000|2026-12-20|2026-12-23|3.0|1|33": {
+  "antal": 1,
+  "beskrivelse": "33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
+  "butik": "REMA 1000",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 9.09,
+  "foerst_set": "2026-12-14",
+  "fra": "2026-12-20",
+  "id": "IyBMWayUaABZQBIUwCMV_",
+  "literpris": 9.09,
+  "maengde": 33,
+  "noter": [
+   "max 72 stk"
+  ],
+  "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pris": 3.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 3.0,
+  "til": "2026-12-23",
+  "type": "?",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|REMA 1000|2026-12-20|2026-12-23|72.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "Kasse med 24 stk. 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
+  "butik": "REMA 1000",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 9.09,
+  "foerst_set": "2026-12-14",
+  "fra": "2026-12-20",
+  "id": "YKdYGfGlYVYaLNkhUNpRm",
+  "literpris": 9.09,
+  "maengde": 33,
+  "noter": [
+   "max 72 stk"
+  ],
+  "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pris": 72.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 3.0,
+  "til": "2026-12-23",
   "type": "?",
   "vare": "Pepsi Max"
  },
