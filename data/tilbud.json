@@ -362,6 +362,32 @@
   "type": "?",
   "vare": "Kærgården Let"
  },
+ "Kærgården Let|Netto|2026-12-19|2026-12-23|7.5|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
+  "butik": "Netto",
+  "enhed": "kg",
+  "enhedspris": 37.5,
+  "foerst_set": "2026-12-16",
+  "fra": "2026-12-19",
+  "gram": 200,
+  "id": "ool2wfEKJROcOkFI4hYC-",
+  "kilopris": 37.5,
+  "maengde": 200,
+  "noter": [
+   "max 6 stk"
+  ],
+  "overskrift": "Kærgården original eller let",
+  "pris": 7.5,
+  "status": "ja",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 7.5,
+  "til": "2026-12-23",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Kærgården Let|REMA 1000|2026-12-03|2026-12-05|10.0|1|200": {
   "antal": 1,
   "beskrivelse": "200 g 50.00 pr. kg Ved køb af flere end 6 stk. pr. variant pr. dag er prisen op til 24.95 pr. stk.",
@@ -854,6 +880,32 @@
   "type": "?",
   "vare": "Pepsi Max"
  },
+ "Pepsi Max|Bilka|2026-12-18|2026-12-24|65.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.21 FRIT VALG MAX. 6 RAMMER TIL DENNE PRIS",
+  "butik": "Bilka",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.21,
+  "foerst_set": "2026-12-16",
+  "fra": "2026-12-18",
+  "id": "mHU3l5nBD8tvpA3zWX29w",
+  "literpris": 8.21,
+  "maengde": 33,
+  "noter": [
+   "max 6 rammer"
+  ],
+  "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pris": 65.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.71,
+  "til": "2026-12-24",
+  "type": "dåse",
+  "vare": "Pepsi Max"
+ },
  "Pepsi Max|Brugsen|2026-11-20|2026-12-03|13.0|1|50": {
   "antal": 1,
   "beskrivelse": "Flere varianter. 50-150 cl. Literpris maks. 26,00 + pant.",
@@ -907,14 +959,14 @@
  },
  "Pepsi Max|Brugsen|2026-12-18|2026-12-23|89.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Sælges i hele forpakninger. 24 x 33 cl. Literpris 11,24 + pant.",
+  "beskrivelse": "24 x 33 cl. Literpris 11,24 + pant. 1 pakke",
   "butik": "Brugsen",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 11.24,
   "foerst_set": "2026-12-16",
   "fra": "2026-12-18",
-  "id": "yadAZy9wrWBJe9oJzO868",
+  "id": "XwCnBpZ0DKSauIt63FbDc",
   "literpris": 11.24,
   "maengde": 33,
   "noter": [],
@@ -955,18 +1007,18 @@
  },
  "Pepsi Max|Kvickly|2026-12-18|2026-12-24|69.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele forpakninger.",
+  "beskrivelse": "Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
   "butik": "Kvickly",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 8.71,
   "foerst_set": "2026-12-16",
   "fra": "2026-12-18",
-  "id": "QMaCKVVLZuPPaUUYTOgrV",
+  "id": "H4NaBTiqejlpTUW0L0DZ4",
   "literpris": 8.71,
   "maengde": 33,
   "noter": [
-   "max 6 pakker"
+   "max 6 stk"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max",
   "pris": 69.0,
@@ -1225,7 +1277,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-12-09",
   "fra": "2026-12-11",
-  "id": "hk1S36F_BNmasEbY8I9dS",
+  "id": "7rhD3qPDINqgmSmJoVFkN",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [
@@ -1251,7 +1303,7 @@
   "enhedspris": 4.85,
   "foerst_set": "2026-12-16",
   "fra": "2026-12-18",
-  "id": "w7rkwaBviuQ0XohMi6Ewi",
+  "id": "GppxjCI9XDiG7uwE6ttV6",
   "literpris": 4.85,
   "maengde": 33,
   "noter": [
@@ -1398,6 +1450,32 @@
   "stykpris": 4.08,
   "til": "2026-12-31",
   "type": "flaske",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|Netto|2026-12-19|2026-12-23|65.0|24|33": {
+  "antal": 24,
+  "beskrivelse": "PRISEN GÆLDER KUN VED KØB AF HELE FORPAKNINGER 24 x 33 cl. + pant. Pr. liter 8,21 Max. 6 rammer pr. variant pr. kunde pr. dag til denne pris",
+  "butik": "Netto",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.21,
+  "foerst_set": "2026-12-16",
+  "fra": "2026-12-19",
+  "id": "AMkAhDHTTQym6WhZyIojR",
+  "literpris": 8.21,
+  "maengde": 33,
+  "noter": [
+   "max 6 rammer"
+  ],
+  "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pris": 65.0,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.71,
+  "til": "2026-12-23",
+  "type": "?",
   "vare": "Pepsi Max"
  },
  "Pepsi Max|REMA 1000|2026-12-13|2026-12-19|3.0|1|33": {

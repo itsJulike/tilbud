@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-16T02:20+01:00",
+ "opdateret": "2026-12-16T08:23+01:00",
  "i_dag": "2026-12-16",
  "varer": [
   {
@@ -55,6 +55,48 @@
      "foerst_set": "2026-12-16"
     },
     {
+     "butik": "Bilka",
+     "pris": 65.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 8.21,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 8.21,
+     "pakning": "24 × 33 cl",
+     "type": "dåse",
+     "stykpris": 2.71,
+     "fra": "2026-12-18",
+     "til": "2026-12-24",
+     "noter": [
+      "max 6 rammer"
+     ],
+     "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.21 FRIT VALG MAX. 6 RAMMER TIL DENNE PRIS",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-16"
+    },
+    {
+     "butik": "Netto",
+     "pris": 65.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 8.21,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 8.21,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 2.71,
+     "fra": "2026-12-19",
+     "til": "2026-12-23",
+     "noter": [
+      "max 6 rammer"
+     ],
+     "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: PRISEN GÆLDER KUN VED KØB AF HELE FORPAKNINGER 24 x 33 cl. + pant. Pr. liter 8,21 Max. 6 rammer pr. variant pr. kunde pr. dag til denne pris",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-16"
+    },
+    {
      "butik": "Min Købmand",
      "pris": 69.0,
      "antal": 24,
@@ -91,9 +133,9 @@
      "fra": "2026-12-18",
      "til": "2026-12-24",
      "noter": [
-      "max 6 pakker"
+      "max 6 stk"
      ],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele forpakninger.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
      "gaelder_nu": false,
      "foerst_set": "2026-12-16"
     },
@@ -317,7 +359,7 @@
      "fra": "2026-12-18",
      "til": "2026-12-23",
      "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Sælges i hele forpakninger. 24 x 33 cl. Literpris 11,24 + pant.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: 24 x 33 cl. Literpris 11,24 + pant. 1 pakke",
      "gaelder_nu": false,
      "foerst_set": "2026-12-16"
     },
@@ -473,6 +515,27 @@
      "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
      "gaelder_nu": true,
      "foerst_set": "2026-12-09"
+    },
+    {
+     "butik": "Netto",
+     "pris": 7.5,
+     "antal": 1,
+     "gram": 200,
+     "kilopris": 37.5,
+     "maengde": 200,
+     "enhed": "kg",
+     "enhedspris": 37.5,
+     "pakning": "200 g",
+     "type": "?",
+     "stykpris": 7.5,
+     "fra": "2026-12-19",
+     "til": "2026-12-23",
+     "noter": [
+      "max 6 stk"
+     ],
+     "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-16"
     },
     {
      "butik": "MENY",
