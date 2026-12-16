@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-16T08:23+01:00",
+ "opdateret": "2026-12-16T17:04+01:00",
  "i_dag": "2026-12-16",
  "varer": [
   {
@@ -216,9 +216,7 @@
      "stykpris": 3.0,
      "fra": "2026-12-13",
      "til": "2026-12-19",
-     "noter": [
-      "max 72 stk"
-     ],
+     "noter": [],
      "beskrivelse": "Pepsi Max eller Faxe Kondi: Kasse med 24 stk. 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
      "gaelder_nu": true,
      "foerst_set": "2026-12-07"
@@ -681,7 +679,7 @@
      "noter": [
       "Kærgården Let ikke nævnt"
      ],
-     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 75,00. 1 pakke",
+     "beskrivelse": "Kærgården smørbar: 200 g. Kg-pris 75,00. 1 pakke.",
      "gaelder_nu": true,
      "foerst_set": "2026-12-09"
     },

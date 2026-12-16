@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 16/12/2026 kl. 08:23. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 16/12/2026 kl. 17:04. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -32,7 +32,7 @@ Opdateret 16/12/2026 kl. 08:23. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | **8,71** | 2,88 | Min Købmand | 69,00 | 24 × 33 cl | ? | fre 11/12 – tor 17/12 | max 4 rammer, afhentningspris |
 | **8,84** | 2,92 | Løvbjerg | 69,99 | 24 × 33 cl | dåse | fre 11/12 – tor 17/12 | antal udregnet fra samlet mængde |
 | **9,09** | 3,00 | REMA 1000 | 3,00 | 33 cl | ? | søn 13/12 – lør 19/12 | max 72 stk |
-| **9,09** | 3,00 | REMA 1000 | 72,00 | 24 × 33 cl | ? | søn 13/12 – lør 19/12 | max 72 stk |
+| **9,09** | 3,00 | REMA 1000 | 72,00 | 24 × 33 cl | ? | søn 13/12 – lør 19/12 |  |
 | **9,97** | 3,29 | 365discount | 79,00 | 24 × 33 cl | ? | tor 10/12 – ons 16/12 |  |
 | **10,73** | 3,54 | føtex | 85,00 | 24 × 33 cl | dåse | fre 11/12 – tor 17/12 |  |
 | **11,24** | 3,71 | Brugsen | 89,00 | 24 × 33 cl | ? | fre 4/12 – tor 17/12 |  |
