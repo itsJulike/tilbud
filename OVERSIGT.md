@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 15/12/2026 kl. 13:00. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 16/12/2026 kl. 02:20. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -10,20 +10,20 @@ Opdateret 15/12/2026 kl. 13:00. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Dag | Billigst | Kr/l | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| tir 15/12 | Min Købmand | **8,71** | 2,88 | 24 × 33 cl | Løvbjerg 8,84 kr/l (24 × 33 cl) |
 | ons 16/12 | Min Købmand | **8,71** | 2,88 | 24 × 33 cl | Løvbjerg 8,84 kr/l (24 × 33 cl) |
 | tor 17/12 | Min Købmand | **8,71** | 2,88 | 24 × 33 cl | Løvbjerg 8,84 kr/l (24 × 33 cl) |
-| fre 18/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
-| lør 19/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
-| søn 20/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
-| man 21/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
-| tir 22/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
-| ons 23/12 | REMA 1000 | **9,09** | 3,00 | 33 cl | REMA 1000 9,09 kr/l (24 × 33 cl) |
-| tor 24/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
+| fre 18/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Kvickly 8,71 kr/l (24 × 33 cl) |
+| lør 19/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Kvickly 8,71 kr/l (24 × 33 cl) |
+| søn 20/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Kvickly 8,71 kr/l (24 × 33 cl) |
+| man 21/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Kvickly 8,71 kr/l (24 × 33 cl) |
+| tir 22/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Kvickly 8,71 kr/l (24 × 33 cl) |
+| ons 23/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Kvickly 8,71 kr/l (24 × 33 cl) |
+| tor 24/12 | Kvickly | **8,71** | 2,88 | 24 × 33 cl | SuperBrugsen 8,71 kr/l (24 × 33 cl) |
 | fre 25/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
 | lør 26/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
 | søn 27/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
 | man 28/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
+| tir 29/12 | Netto | **12,37** | 4,08 | 12 × 33 cl | føtex 12,37 kr/l (12 × 33 cl) |
 
 ### Gælder nu
 
@@ -47,8 +47,12 @@ Opdateret 15/12/2026 kl. 13:00. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Kr/l | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
+| **4,85** | 1,60 | Løvbjerg | 79,99 | 50 × 33 cl | ? | fre 18/12 – ons 23/12 | flere pakninger: 6–50 stk |
+| **8,71** | 2,88 | Kvickly | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 pakker |
+| **8,71** | 2,88 | SuperBrugsen | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 pakker |
 | **9,09** | 3,00 | REMA 1000 | 3,00 | 33 cl | ? | søn 20/12 – ons 23/12 | max 72 stk |
 | **9,09** | 3,00 | REMA 1000 | 72,00 | 24 × 33 cl | ? | søn 20/12 – ons 23/12 | max 72 stk |
+| **11,24** | 3,71 | Brugsen | 89,00 | 24 × 33 cl | ? | fre 18/12 – ons 23/12 |  |
 
 ## 🧈 Kærgården Let
 
@@ -58,7 +62,6 @@ Opdateret 15/12/2026 kl. 13:00. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Dag | Billigst | Kr/kg | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| tir 15/12 | Netto | **37,50** | 7,50 | 200 g | MENY 44,75 kr/kg (200 g) |
 | ons 16/12 | Netto | **37,50** | 7,50 | 200 g | MENY 44,75 kr/kg (200 g) |
 | tor 17/12 | Netto | **37,50** | 7,50 | 200 g | MENY 44,75 kr/kg (200 g) |
 | fre 18/12 | Netto | **37,50** | 7,50 | 200 g | nemlig 60,00 kr/kg (200 g) |
@@ -72,6 +75,7 @@ Opdateret 15/12/2026 kl. 13:00. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | lør 26/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | søn 27/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | man 28/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| tir 29/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 
 ### Gælder nu
 
