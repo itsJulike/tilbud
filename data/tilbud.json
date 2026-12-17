@@ -1277,7 +1277,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-12-09",
   "fra": "2026-12-11",
-  "id": "7rhD3qPDINqgmSmJoVFkN",
+  "id": "hk1S36F_BNmasEbY8I9dS",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [
@@ -1292,6 +1292,32 @@
   "stykpris": 4.0,
   "til": "2026-12-17",
   "type": "dåse",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|Løvbjerg|2026-12-17|2026-12-19|64.99|24|33": {
+  "antal": 24,
+  "beskrivelse": "🚨🔥 JA TAK – PALLESALG 🔥🚨 💙 PEPSI MAX TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til jul og nytår! 🎄🎉 Vi har et knaldgodt tilbud på Pepsi Max – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING torsdag til lørdag SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
+  "butik": "Løvbjerg",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.21,
+  "foerst_set": "2026-12-17",
+  "fra": "2026-12-17",
+  "id": "aAaQYuUImfDSw7aKUqWtC",
+  "literpris": 8.21,
+  "maengde": 33,
+  "noter": [
+   "max 4 kasser"
+  ],
+  "overskrift": "PEPSI MAX 24 x 33 cl. PET-flasker",
+  "pris": 64.99,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.71,
+  "til": "2026-12-19",
+  "type": "flaske",
   "vare": "Pepsi Max"
  },
  "Pepsi Max|Løvbjerg|2026-12-18|2026-12-23|79.99|50|33": {

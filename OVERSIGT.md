@@ -1,18 +1,18 @@
 # Tilbud
 
-Opdateret 17/12/2026 kl. 12:45. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 17/12/2026 kl. 20:45. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
-> **Billigst lige nu:** 8,71 kr/l (2,88 kr/stk) hos Min Købmand – 24 × 33 cl for 69,00 kr, fre 11/12 – tor 17/12
+> **Billigst lige nu:** 8,21 kr/l (2,71 kr/stk) hos Løvbjerg – 24 × 33 cl for 64,99 kr, tor 17/12 – lør 19/12
 
 ### Dag for dag
 
 | Dag | Billigst | Kr/l | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| tor 17/12 | Min Købmand | **8,71** | 2,88 | 24 × 33 cl | Løvbjerg 8,84 kr/l (24 × 33 cl) |
-| fre 18/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Bilka 8,21 kr/l (24 × 33 cl) |
-| lør 19/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Bilka 8,21 kr/l (24 × 33 cl) |
+| tor 17/12 | Løvbjerg | **8,21** | 2,71 | 24 × 33 cl | Min Købmand 8,71 kr/l (24 × 33 cl) |
+| fre 18/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
+| lør 19/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Løvbjerg 8,21 kr/l (24 × 33 cl) |
 | søn 20/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Bilka 8,21 kr/l (24 × 33 cl) |
 | man 21/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Bilka 8,21 kr/l (24 × 33 cl) |
 | tir 22/12 | Løvbjerg | **4,85** | 1,60 | 50 × 33 cl | Bilka 8,21 kr/l (24 × 33 cl) |
@@ -29,6 +29,7 @@ Opdateret 17/12/2026 kl. 12:45. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Kr/l | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
+| **8,21** | 2,71 | Løvbjerg | 64,99 | 24 × 33 cl | flaske | tor 17/12 – lør 19/12 | max 4 kasser |
 | **8,71** | 2,88 | Min Købmand | 69,00 | 24 × 33 cl | ? | fre 11/12 – tor 17/12 | max 4 rammer, afhentningspris |
 | **8,84** | 2,92 | Løvbjerg | 69,99 | 24 × 33 cl | dåse | fre 11/12 – tor 17/12 | antal udregnet fra samlet mængde |
 | **9,09** | 3,00 | REMA 1000 | 3,00 | 33 cl | ? | søn 13/12 – lør 19/12 | max 72 stk |
