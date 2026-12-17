@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-16T23:38+01:00",
- "i_dag": "2026-12-16",
+ "opdateret": "2026-12-17T12:45+01:00",
+ "i_dag": "2026-12-17",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -31,7 +31,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-09"
    },
-   "antal_nu": 13,
+   "antal_nu": 12,
    "tilbud": [
     {
      "butik": "Løvbjerg",
@@ -154,9 +154,9 @@
      "fra": "2026-12-18",
      "til": "2026-12-24",
      "noter": [
-      "max 6 stk"
+      "max 6 pakker"
      ],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde Sælges i hele for pakninger",
      "gaelder_nu": false,
      "foerst_set": "2026-12-16"
     },
@@ -262,25 +262,6 @@
      "beskrivelse": "Pepsi Max eller Faxe Kondi: Kasse med 24 stk. 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
      "gaelder_nu": false,
      "foerst_set": "2026-12-14"
-    },
-    {
-     "butik": "365discount",
-     "pris": 79.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 9.97,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 9.97,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 3.29,
-     "fra": "2026-12-10",
-     "til": "2026-12-16",
-     "noter": [],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Sælges i hele forpakninger 24 x 33 cl. Literpris 9,97 + pant. 1 pakke.",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-08"
     },
     {
      "butik": "føtex",
