@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-18T20:45+01:00",
- "i_dag": "2026-12-18",
+ "opdateret": "2026-12-19T11:51+01:00",
+ "i_dag": "2026-12-19",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -30,7 +30,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-16"
    },
-   "antal_nu": 11,
+   "antal_nu": 12,
    "tilbud": [
     {
      "butik": "Løvbjerg",
@@ -134,7 +134,7 @@
       "max 6 rammer"
      ],
      "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: PRISEN GÆLDER KUN VED KØB AF HELE FORPAKNINGER 24 x 33 cl. + pant. Pr. liter 8,21 Max. 6 rammer pr. variant pr. kunde pr. dag til denne pris",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-16"
     },
     {
@@ -173,9 +173,9 @@
      "fra": "2026-12-18",
      "til": "2026-12-24",
      "noter": [
-      "max 6 pakker"
+      "max 6 stk"
      ],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde Sælges i hele for pakninger",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
      "gaelder_nu": true,
      "foerst_set": "2026-12-16"
     },
@@ -339,38 +339,17 @@
     "pakning": "200 g",
     "type": "?",
     "stykpris": 7.5,
-    "fra": "2026-12-12",
-    "til": "2026-12-18",
+    "fra": "2026-12-19",
+    "til": "2026-12-23",
     "noter": [
      "max 6 stk"
     ],
     "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
     "gaelder_nu": true,
-    "foerst_set": "2026-12-09"
+    "foerst_set": "2026-12-16"
    },
    "antal_nu": 4,
    "tilbud": [
-    {
-     "butik": "Netto",
-     "pris": 7.5,
-     "antal": 1,
-     "gram": 200,
-     "kilopris": 37.5,
-     "maengde": 200,
-     "enhed": "kg",
-     "enhedspris": 37.5,
-     "pakning": "200 g",
-     "type": "?",
-     "stykpris": 7.5,
-     "fra": "2026-12-12",
-     "til": "2026-12-18",
-     "noter": [
-      "max 6 stk"
-     ],
-     "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-09"
-    },
     {
      "butik": "Netto",
      "pris": 7.5,
@@ -389,7 +368,7 @@
       "max 6 stk"
      ],
      "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-16"
     },
     {
