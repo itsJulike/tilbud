@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-19T20:07+01:00",
- "i_dag": "2026-12-19",
+ "opdateret": "2026-12-20T11:54+01:00",
+ "i_dag": "2026-12-20",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -75,27 +75,6 @@
      "foerst_set": "2026-12-18"
     },
     {
-     "butik": "Løvbjerg",
-     "pris": 64.99,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.21,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.21,
-     "pakning": "24 × 33 cl",
-     "type": "flaske",
-     "stykpris": 2.71,
-     "fra": "2026-12-17",
-     "til": "2026-12-19",
-     "noter": [
-      "max 4 kasser"
-     ],
-     "beskrivelse": "PEPSI MAX 24 x 33 cl. PET-flasker: 🚨🔥 JA TAK – PALLESALG 🔥🚨 💙 PEPSI MAX TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til jul og nytår! 🎄🎉 Vi har et knaldgodt tilbud på Pepsi Max – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING torsdag til lørdag SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-17"
-    },
-    {
      "butik": "Bilka",
      "pris": 65.0,
      "antal": 24,
@@ -138,6 +117,27 @@
      "foerst_set": "2026-12-16"
     },
     {
+     "butik": "Løvbjerg",
+     "pris": 64.99,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 8.21,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 8.21,
+     "pakning": "24 × 33 cl",
+     "type": "flaske",
+     "stykpris": 2.71,
+     "fra": "2026-12-20",
+     "til": "2026-12-21",
+     "noter": [
+      "max 4 kasser"
+     ],
+     "beskrivelse": "PEPSI MAX 24 x 33 cl. PET-flasker: 🚨🔥 JA TAK – PALLESALG 🔥🚨 💙 PEPSI MAX ELLER FAXE KONDI TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til jul og nytår! 🎄🎉 Vi har et knaldgodt tilbud på Pepsi Max og Faxe kondi – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX el. Faxe kondi 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING SØNDAG OG MANDAG ud SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
+     "gaelder_nu": true,
+     "foerst_set": "2026-12-20"
+    },
+    {
      "butik": "Kvickly",
      "pris": 69.0,
      "antal": 24,
@@ -173,51 +173,11 @@
      "fra": "2026-12-18",
      "til": "2026-12-24",
      "noter": [
-      "max 6 stk"
+      "max 6 pakker"
      ],
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde Sælges i hele for pakninger",
      "gaelder_nu": true,
      "foerst_set": "2026-12-16"
-    },
-    {
-     "butik": "REMA 1000",
-     "pris": 3.0,
-     "antal": 1,
-     "cl": 33,
-     "literpris": 9.09,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 9.09,
-     "pakning": "33 cl",
-     "type": "?",
-     "stykpris": 3.0,
-     "fra": "2026-12-13",
-     "til": "2026-12-19",
-     "noter": [
-      "max 72 stk"
-     ],
-     "beskrivelse": "Pepsi Max eller Faxe Kondi: 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-07"
-    },
-    {
-     "butik": "REMA 1000",
-     "pris": 72.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 9.09,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 9.09,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 3.0,
-     "fra": "2026-12-13",
-     "til": "2026-12-19",
-     "noter": [],
-     "beskrivelse": "Pepsi Max eller Faxe Kondi: Kasse med 24 stk. 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-07"
     },
     {
      "butik": "REMA 1000",
@@ -237,7 +197,7 @@
       "max 72 stk"
      ],
      "beskrivelse": "Pepsi Max eller Faxe Kondi: 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-14"
     },
     {
@@ -258,7 +218,7 @@
       "max 72 stk"
      ],
      "beskrivelse": "Pepsi Max eller Faxe Kondi: Kasse med 24 stk. 33 cl. Ex. pant Ved køb af flere end 72 stk. pr. variant pr. dag er prisen op til 6.89 pr. stk.",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-14"
     },
     {
@@ -348,7 +308,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-16"
    },
-   "antal_nu": 4,
+   "antal_nu": 3,
    "tilbud": [
     {
      "butik": "Netto",
@@ -370,27 +330,6 @@
      "beskrivelse": "Kærgården original eller let: 200 g. Pr. kg 37,50 Max. 6 stk. pr. variant pr. kunde pr. dag til denne pris",
      "gaelder_nu": true,
      "foerst_set": "2026-12-16"
-    },
-    {
-     "butik": "nemlig",
-     "pris": 12.0,
-     "antal": 1,
-     "gram": 200,
-     "kilopris": 60.0,
-     "maengde": 200,
-     "enhed": "kg",
-     "enhedspris": 60.0,
-     "pakning": "200 g",
-     "type": "?",
-     "stykpris": 12.0,
-     "fra": "2026-12-14",
-     "til": "2026-12-19",
-     "noter": [
-      "Kærgården Let ikke nævnt"
-     ],
-     "beskrivelse": "Smørbar øko. fra Kærgården: 200 g · 60,00 kr./kg",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-14"
     },
     {
      "butik": "Lidl",
