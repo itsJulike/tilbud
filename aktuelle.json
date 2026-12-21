@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-20T20:20+01:00",
- "i_dag": "2026-12-20",
+ "opdateret": "2026-12-21T14:10+01:00",
+ "i_dag": "2026-12-21",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -30,7 +30,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-16"
    },
-   "antal_nu": 12,
+   "antal_nu": 14,
    "tilbud": [
     {
      "butik": "Løvbjerg",
@@ -180,6 +180,25 @@
      "foerst_set": "2026-12-16"
     },
     {
+     "butik": "nemlig",
+     "pris": 69.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 8.71,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 8.71,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 2.88,
+     "fra": "2026-12-21",
+     "til": "2026-12-26",
+     "noter": [],
+     "beskrivelse": "Faxe Kondi eller Pepsi Max so: 20 - 24 x 0,33 l · Frit valg / Flere varianter",
+     "gaelder_nu": true,
+     "foerst_set": "2026-12-21"
+    },
+    {
      "butik": "REMA 1000",
      "pris": 3.0,
      "antal": 1,
@@ -277,6 +296,27 @@
      "beskrivelse": "Øl eller sodavandsmarked: 12x33 cl. Pet. Faxe Kondi eller Pepsi Max. 12x33 cl. ds. Royal Pilsner eller Classic. Ekskl. embl. Gælder kun lukkede forpakninger. Pr. liter 12,37",
      "gaelder_nu": true,
      "foerst_set": "2026-11-25"
+    },
+    {
+     "butik": "nemlig",
+     "pris": 99.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 12.5,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 12.5,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 4.12,
+     "fra": "2026-12-21",
+     "til": "2026-12-26",
+     "noter": [
+      "„flere varianter“, Pepsi Max ikke nævnt"
+     ],
+     "beskrivelse": "Pepsi, Faxe Kondi eller Ege: 24 x 0,33 l · Frit valg / Flere varianter · 3,96 kr./stk",
+     "gaelder_nu": true,
+     "foerst_set": "2026-12-21"
     }
    ]
   },
