@@ -1806,18 +1806,18 @@
  },
  "Pepsi Max|SuperBrugsen|2026-12-18|2026-12-24|69.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
+  "beskrivelse": "Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele forpakninger",
   "butik": "SuperBrugsen",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 8.71,
   "foerst_set": "2026-12-16",
   "fra": "2026-12-18",
-  "id": "RYAV9SCPJmdLgJ5hDbq2C",
+  "id": "x1uo9Niut75wuWT_j-1yY",
   "literpris": 8.71,
   "maengde": 33,
   "noter": [
-   "max 6 stk"
+   "max 6 pakker"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max",
   "pakning_usikker": false,
