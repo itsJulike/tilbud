@@ -72,7 +72,7 @@ content: |
   {% if b %}**Billigst nu:** {{ b.butik }} – {{ b.literpris }} kr/l ({{ b.stykpris }} kr/stk),
   {{ b.pakning }} for {{ b.pris }} kr, til {{ b.til }}{% endif %}
 
-  {% for t in state_attr('sensor.pepsi_max_billigst', 'tilbud') or [] %}
+  {% for t in state_attr('sensor.pepsi_max_billigst', 'tilbud') or [] if not t.pakning_usikker %}
   - {{ t.literpris }} kr/l · {{ t.stykpris }} kr/stk – {{ t.butik }} ({{ t.fra[8:] }}/{{ t.fra[5:7] }}–{{ t.til[8:] }}/{{ t.til[5:7] }})
   {% endfor %}
 ```
@@ -108,6 +108,9 @@ Google henter abonnerede kalendere et par gange i døgnet, så nye tilbud kan v�
   varianter“. Pepsi Max er næsten altid med i de tilbud.
 - „Flere størrelser: 50 cl–150 cl“ betyder, at prisen gælder flere størrelser. Literprisen er regnet
   for den største størrelse inden for grænserne (1,5 l tæller ikke med).
+- „flere pakninger: 6–50 stk“ med „?“ som pris betyder, at avisens data kun giver et spænd, og at teksten
+  ikke bekræfter antallet. Så kan prisen ikke regnes ud: tilbuddet står sidst og kan ikke blive billigst,
+  komme i kalenderen eller give alarm (`pakning_usikker` i `aktuelle.json`).
 - Grænsebutikker er ikke med.
 
 ## Tilføj en vare

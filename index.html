@@ -232,7 +232,11 @@
   const underGraense = t => V.alarm_max_pris != null ? t.stykpris <= V.alarm_max_pris + 1e-9
     : V.alarm_max_literpris != null ? t.enhedspris <= V.alarm_max_literpris + 1e-9 : null;
   const graenseTekst = () => V.alarm_max_pris != null ? `${kr(V.alarm_max_pris)} kr` : `${kr(V.alarm_max_literpris)} kr/l`;
-  const sorter = lst => [...lst].sort((a, b) => a[maal] - b[maal] || a.fra.localeCompare(b.fra));
+  // Uklar pakning: avisen giver kun et spænd (fx 6–50 stk), så literprisen er et gæt. Står sidst og kan ikke være billigst.
+  const uklar = t => !!t.pakning_usikker;
+  const sikre = lst => lst.filter(t => !uklar(t));
+  const sorter = lst => [...lst].sort((a, b) => uklar(a) - uklar(b) || a[maal] - b[maal] || a.fra.localeCompare(b.fra));
+  const prisTekst = t => uklar(t) ? "?" : kr(hoved(t));
   const id = t => t.butik + t.fra + t.pris;
   const initialer = n => n.replace(/[^\p{L}\p{N} ]/gu, "").split(/\s+/).filter(Boolean)
     .map(o => o[0]).join("").slice(0, 2).toUpperCase() || n.slice(0, 2);
@@ -264,7 +268,7 @@
   }
 
   function raad(nu, kommende) {
-    const snart = sorter(kommende.filter(t => dageTil(t.fra) <= 7 && underGraense(t) !== false))[0];
+    const snart = sorter(sikre(kommende).filter(t => dageTil(t.fra) <= 7 && underGraense(t) !== false))[0];
     const nuOk = nu && underGraense(nu) !== false;
     if (snart && (!nuOk || snart[maal] < nu[maal] - 0.005)) {
       const forskel = nuOk ? ` – ${kr(hoved(nu) - hoved(snart))} ${hovedEnhed()} billigere` : "";
@@ -287,7 +291,7 @@
     const bedstPrDag = {};
     for (let i = 0; i < DAGE; i++) {
       const d = plus(iDag, i);
-      const paa = alle.filter(t => t.fra <= d && d <= t.til);
+      const paa = sikre(alle).filter(t => t.fra <= d && d <= t.til);
       if (paa.length) bedstPrDag[d] = Math.min(...paa.map(t => t[maal]));
     }
     let html = "";
@@ -298,10 +302,10 @@
     synlige.forEach((t, r) => {
       const start = Math.max(0, dageTil(t.fra)), stop = Math.min(DAGE - 1, dageTil(t.til));
       let bedst = false;
-      for (let i = start; i <= stop; i++) if (bedstPrDag[plus(iDag, i)] === t[maal]) bedst = true;
+      for (let i = start; i <= stop; i++) if (!uklar(t) && bedstPrDag[plus(iDag, i)] === t[maal]) bedst = true;
       const kl = ["bar", bedst ? "bedst" : "", t.fra < iDag ? "fortsat-v" : "", t.til > slut ? "fortsat-h" : ""].join(" ");
-      const titel = `${t.butik}: ${kr(hoved(t))} ${hovedEnhed()}, ${t.pakning}, ${periode(t)}`;
-      html += `<div class="tl-navn${bedst ? " bedst" : ""}" style="grid-row:${r + 2};grid-column:1"><b class="tal">${kr(hoved(t))}</b> ${esc(t.butik)}</div>`;
+      const titel = `${t.butik}: ${prisTekst(t)} ${hovedEnhed()}, ${t.pakning}, ${periode(t)}`;
+      html += `<div class="tl-navn${bedst ? " bedst" : ""}" style="grid-row:${r + 2};grid-column:1"><b class="tal">${prisTekst(t)}</b> ${esc(t.butik)}</div>`;
       html += `<button class="${kl}" style="grid-row:${r + 2};grid-column:${start + 2} / ${stop + 3}" aria-label="${esc(titel)}" data-id="${esc(id(t))}"></button>`;
     });
     const flere = alle.length > FOERST_VIST
@@ -315,15 +319,16 @@
     if (!lst.length) return "";
     const rk = sorter(lst).map(t => {
       const chips = [];
+      if (uklar(t)) chips.push(`<span class="chip rav">pakning uklar i avisen</span>`);
       if (t.type !== "?") chips.push(`<span class="chip neutral">${esc(t.type)}</span>`);
       for (const n of t.noter) chips.push(`<span class="chip ${n.includes("ikke nævnt") ? "rav" : "neutral"}">${esc(n)}</span>`);
-      if (underGraense(t) === false) chips.push(`<span class="chip rav">over ${graenseTekst()}</span>`);
+      if (!uklar(t) && underGraense(t) === false) chips.push(`<span class="chip rav">over ${graenseTekst()}</span>`);
       const naar = t.fra > iDag ? `fra ${relDag(t.fra)}` : `til og med ${relDag(t.til)}`;
       return `<li id="t-${esc(id(t))}" class="${id(t) === bedstId ? "fremhaevet" : ""}" title="${esc(t.beskrivelse)}">
         <div class="logo" aria-hidden="true">${esc(initialer(t.butik))}</div>
         <div><div class="navn">${esc(t.butik)}</div>
           <div class="info">${esc(t.pakning)}${erKg() ? ` · ${kr(t.enhedspris)} kr/kg` : ` for ${kr(t.pris)} kr`} · ${naar}</div></div>
-        <div class="pris tal">${kr(hoved(t))}<span>${hovedEnhed()}</span></div>
+        <div class="pris tal">${prisTekst(t)}<span>${hovedEnhed()}</span></div>
         ${chips.length ? `<div class="chips">${chips.join("")}</div>` : ""}
       </li>`;
     }).join("");
@@ -372,7 +377,7 @@
 
   const beregnerData = {};
   function beregner(vare, gaelder, kommende) {
-    const valgmuligheder = [...sorter(gaelder), ...sorter(kommende)];
+    const valgmuligheder = [...sorter(sikre(gaelder)), ...sorter(sikre(kommende))];
     if (!valgmuligheder.length) return "";
     beregnerData[vare.navn] = { vare, valgmuligheder };
     return `<div class="kort beregner ind f3" data-beregner="${esc(vare.navn)}">${beregnerIndhold(vare, valgmuligheder)}</div>`;
@@ -399,7 +404,7 @@
       const aktuelle = vare.tilbud.filter(t => t.til >= iDag);
       const gaelder = aktuelle.filter(t => t.fra <= iDag);
       const kommende = aktuelle.filter(t => t.fra > iDag);
-      const bedst = sorter(gaelder)[0];
+      const bedst = sorter(sikre(gaelder))[0];
       if (aktuelle.length && aktuelle.every(usikker)) html += `<div class="kort advarsel ind"><b>Ingen aviser nævner ${esc(vare.navn)} direkte.</b>
         Tilbuddene herunder nævner kun mærket, så tjek i butikken, om ${esc(vare.navn)} er med.</div>`;
       html += helt(vare, bedst) + raad(bedst, kommende) + beregner(vare, gaelder, kommende) + tidslinje(aktuelle);

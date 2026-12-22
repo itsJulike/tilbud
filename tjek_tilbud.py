@@ -279,14 +279,40 @@ def vurder(t, vare):
 
 
 def normaliser(t):
-    """Ældre historik kendte kun liter."""
+    """Ældre historik kendte kun liter og ikke usikre pakninger."""
     if "enhedspris" not in t and "literpris" in t:
         t.update(maengde=t["cl"], enhed="l", enhedspris=t["literpris"])
+    t["pakning_usikker"] = pakning_usikker(t)
     return t
 
 
+def antal_spaend(t):
+    """„6–50“, hvis avisens data kun giver et spænd af pakninger, ellers None."""
+    for n in t["noter"]:
+        m = re.match(r"flere pakninger: (\d+–\d+) stk", n)
+        if m:
+            return m.group(1)
+    return None
+
+
+def pakning_usikker(t):
+    """Data giver et spænd (fx 6–50 stk), og teksten nævner ikke det største antal ("6/20 ds").
+    Så ved vi ikke, hvor meget man får for prisen, og enhedsprisen er kun et gæt."""
+    if not antal_spaend(t):
+        return False
+    tekst = f"{t['overskrift']} {t['beskrivelse']}"
+    return not re.search(rf"(?<!\d){t['antal']}\s*(ds|dåser?|fl|flasker?|stk|pk|pak)\b", tekst, re.I)
+
+
+def sikre(lst):
+    return [t for t in lst if not t.get("pakning_usikker")]
+
+
 def under_graense(t, vare, felt="alarm"):
-    """Er tilbuddet under varens grænse? felt = 'alarm' eller 'kalender'. None hvis ingen grænse."""
+    """Er tilbuddet under varens grænse? felt = 'alarm' eller 'kalender'. None hvis ingen grænse.
+    Et tilbud med usikker pakning er aldrig under grænsen."""
+    if t.get("pakning_usikker"):
+        return False
     pr_pakke = vare.get(f"{felt}_max_pris")
     pr_enhed = vare.get(f"{felt}_max_literpris") or vare.get(f"{felt}_max_enhedspris")
     if pr_pakke is not None:
@@ -332,6 +358,8 @@ def maengde_tekst(t):
 
 
 def pakning(t):
+    if t.get("pakning_usikker"):
+        return f"{antal_spaend(t)} × {maengde_tekst(t)}"
     return maengde_tekst(t) if t["antal"] == 1 else f"{t['antal']} × {maengde_tekst(t)}"
 
 
@@ -340,14 +368,17 @@ def tabel(tilbud):
     linjer = [f"| Kr/{e} | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |",
               "|---:|---:|---|---:|---|:-:|---|---|"]
     for t in tilbud:
-        linjer.append(f"| **{kr(t['enhedspris'])}** | {kr(t['stykpris'])} | {t['butik']} "
+        usikker = t.get("pakning_usikker")
+        linjer.append(f"| **{'?' if usikker else kr(t['enhedspris'])}** "
+                      f"| {'?' if usikker else kr(t['stykpris'])} | {t['butik']} "
                       f"| {kr(t['pris'])} | {pakning(t)} | {t['type']} | {periode(t)} "
                       f"| {', '.join(t['noter'])} |")
     return "\n".join(linjer)
 
 
 def sorter(lst):
-    return sorted(lst, key=lambda t: (t["enhedspris"], t["fra"]))
+    """Billigst først; tilbud med usikker pakning til sidst."""
+    return sorted(lst, key=lambda t: (bool(t.get("pakning_usikker")), t["enhedspris"], t["fra"]))
 
 
 def kort(t):
@@ -365,15 +396,15 @@ def oversigt(config, aktuelle, i_dag, nu):
         gaelder = sorter([t for t in lst if t["fra"] <= idag <= t["til"]])
         kommende = sorter([t for t in lst if t["fra"] > idag])
         ud += [f"## {vare.get('emoji', '')} {vare['navn']}".replace("#  ", "# "), ""]
-        if gaelder:
-            ud += [f"> **Billigst lige nu:** {kort(gaelder[0])}", ""]
+        if sikre(gaelder):
+            ud += [f"> **Billigst lige nu:** {kort(sikre(gaelder)[0])}", ""]
 
         e = vare.get("enhed", "l")
         ud += ["### Dag for dag", "", f"| Dag | Billigst | Kr/{e} | Kr/stk | Pakning | Næstbedst |",
                "|---|---|---:|---:|---|---|"]
         for n in range(14):
             d = (i_dag + timedelta(days=n)).isoformat()
-            paa_dagen = sorter([t for t in lst if t["fra"] <= d <= t["til"]])
+            paa_dagen = sorter([t for t in sikre(lst) if t["fra"] <= d <= t["til"]])
             if paa_dagen:
                 a = paa_dagen[0]
                 naest = ""
@@ -388,7 +419,8 @@ def oversigt(config, aktuelle, i_dag, nu):
                "### Kommende", "", tabel(kommende) if kommende else "_Ingen kendte endnu._", ""]
 
     ud += ["---", "",
-           "Type: „?“ betyder, at avisen ikke skriver dåse eller flaske. Grænsebutikker er ikke med. "
+           "Type: „?“ betyder, at avisen ikke skriver dåse eller flaske. Pris „?“ betyder, at pakningen er "
+           "uklar i avisen, så prisen ikke kan regnes ud; de tilbud tæller ikke med som billigst. Grænsebutikker er ikke med. "
            "Kalenderen `tilbud.ics` og alarmen er beskrevet i `README.md`.", ""]
     return "\n".join(ud)
 
@@ -450,6 +482,7 @@ def data_til_app(config, aktuelle, i_dag, nu):
             "maengde": t["maengde"], "enhed": t["enhed"], "enhedspris": t["enhedspris"],
             "pakning": pakning(t), "type": t["type"],
             "stykpris": t["stykpris"], "fra": t["fra"], "til": t["til"], "noter": t["noter"],
+            "pakning_usikker": bool(t.get("pakning_usikker")),
             "beskrivelse": f"{t['overskrift']}: {t['beskrivelse']}",
             "gaelder_nu": t["fra"] <= idag <= t["til"], "foerst_set": t.get("foerst_set"),
         } for t in lst]
@@ -459,7 +492,7 @@ def data_til_app(config, aktuelle, i_dag, nu):
                       "alarm_max_literpris": vare.get("alarm_max_literpris"),
                       "alarm_max_pris": vare.get("alarm_max_pris"),
                       "normal_literpris": vare.get("normal_literpris"),
-                      "billigst_nu": nu_[0] if nu_ else None,
+                      "billigst_nu": next(iter(sikre(nu_)), None),
                       "antal_nu": len(nu_), "tilbud": tilbud})
     return {"opdateret": nu.isoformat(timespec="minutes"), "i_dag": idag, "varer": varer}
 
@@ -489,7 +522,7 @@ def main():
         for vare in config["varer"]:
             t = fortolk(o, vare)
             if t and vurder(t, vare):
-                relevante.append(t)
+                relevante.append(normaliser(t))
                 break
 
     varer = {v["navn"]: v for v in config["varer"]}
