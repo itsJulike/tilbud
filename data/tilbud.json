@@ -15,6 +15,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
+  "pakning_usikker": false,
   "pris": 15.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -41,6 +42,7 @@
    "max 6 stk"
   ],
   "overskrift": "Kærgården orginal eller let",
+  "pakning_usikker": false,
   "pris": 8.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -67,6 +69,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
+  "pakning_usikker": false,
   "pris": 16.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -94,6 +97,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
+  "pakning_usikker": false,
   "pris": 12.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -120,6 +124,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
+  "pakning_usikker": false,
   "pris": 15.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -144,6 +149,7 @@
   "maengde": 200,
   "noter": [],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 18.0,
   "status": "ja",
   "stoerrelser_g": [
@@ -170,6 +176,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "ARLA Kærgården",
+  "pakning_usikker": false,
   "pris": 18.95,
   "status": "måske",
   "stoerrelser_g": [
@@ -196,6 +203,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "ARLA Kærgården",
+  "pakning_usikker": false,
   "pris": 18.95,
   "status": "måske",
   "stoerrelser_g": [
@@ -222,6 +230,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smør",
+  "pakning_usikker": false,
   "pris": 16.99,
   "status": "måske",
   "stoerrelser_g": [
@@ -248,6 +257,7 @@
    "max 4 stk"
   ],
   "overskrift": "KÆRGÅRDEN",
+  "pakning_usikker": false,
   "pris": 8.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -274,6 +284,7 @@
    "max 4 stk"
   ],
   "overskrift": "KÆRGÅRDEN",
+  "pakning_usikker": false,
   "pris": 8.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -300,6 +311,7 @@
    "max 3 stk"
   ],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 9.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -326,6 +338,7 @@
    "max 3 stk"
   ],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 9.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -352,6 +365,7 @@
    "max 6 stk"
   ],
   "overskrift": "Kærgården original eller let",
+  "pakning_usikker": false,
   "pris": 7.5,
   "status": "ja",
   "stoerrelser_g": [
@@ -378,6 +392,7 @@
    "max 6 stk"
   ],
   "overskrift": "Kærgården original eller let",
+  "pakning_usikker": false,
   "pris": 7.5,
   "status": "ja",
   "stoerrelser_g": [
@@ -405,6 +420,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 10.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -431,6 +447,7 @@
    "max 3 stk"
   ],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 9.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -457,6 +474,7 @@
    "max 3 stk"
   ],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 9.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -484,6 +502,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
+  "pakning_usikker": false,
   "pris": 12.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -510,6 +529,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården smørbar",
+  "pakning_usikker": false,
   "pris": 15.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -536,6 +556,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården økologisk smørbar eller Arla ØKO økologisk smør",
+  "pakning_usikker": false,
   "pris": 19.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -562,6 +583,7 @@
    "max 6 stk"
   ],
   "overskrift": "Kærgården smørbar",
+  "pakning_usikker": false,
   "pris": 9.95,
   "status": "ja",
   "stoerrelser_g": [
@@ -589,6 +611,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården økologisk smørbar eller Arla ØKO økologisk smør",
+  "pakning_usikker": false,
   "pris": 12.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -615,6 +638,7 @@
    "„flere varianter“, Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 10.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -641,6 +665,7 @@
    "„flere varianter“, Kærgården Let ikke nævnt"
   ],
   "overskrift": "Kærgården",
+  "pakning_usikker": false,
   "pris": 10.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -667,6 +692,7 @@
    "Kærgården Let ikke nævnt"
   ],
   "overskrift": "Smørbar øko. fra Kærgården",
+  "pakning_usikker": false,
   "pris": 12.0,
   "status": "måske",
   "stoerrelser_g": [
@@ -691,6 +717,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max*",
+  "pakning_usikker": false,
   "pris": 89.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -717,6 +744,7 @@
    "max 6 pakker"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max*",
+  "pakning_usikker": false,
   "pris": 65.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -741,6 +769,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max",
+  "pakning_usikker": false,
   "pris": 79.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -769,6 +798,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Faxe Kondi Booster, Faxe eller Pepsi sodavand",
+  "pakning_usikker": false,
   "pris": 10.0,
   "status": "måske",
   "stoerrelser_cl": [
@@ -796,6 +826,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Pepsi eller Faxe Kondi sodavand",
+  "pakning_usikker": false,
   "pris": 89.0,
   "status": "måske",
   "stoerrelser_cl": [
@@ -820,6 +851,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Drikkevaremarked",
+  "pakning_usikker": false,
   "pris": 49.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -846,6 +878,7 @@
    "max 6 stk"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 69.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -870,6 +903,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Drikkevaremarked",
+  "pakning_usikker": false,
   "pris": 49.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -896,6 +930,7 @@
    "max 6 stk"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 59.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -922,6 +957,7 @@
    "max 6 rammer"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 65.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -948,6 +984,7 @@
    "flere størrelser: 50 cl–150 cl"
   ],
   "overskrift": "Faxe Kondi, Booster eller Pepsi Max",
+  "pakning_usikker": false,
   "pris": 13.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -973,6 +1010,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl",
+  "pakning_usikker": false,
   "pris": 89.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -997,6 +1035,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max",
+  "pakning_usikker": false,
   "pris": 89.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1021,6 +1060,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl",
+  "pakning_usikker": false,
   "pris": 99.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1047,6 +1087,7 @@
    "max 6 stk"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max",
+  "pakning_usikker": false,
   "pris": 69.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1074,6 +1115,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Faxe Kondi eller Pepsi",
+  "pakning_usikker": false,
   "pris": 85.0,
   "status": "måske",
   "stoerrelser_cl": [
@@ -1100,6 +1142,7 @@
    "max 6 kasser"
   ],
   "overskrift": "Pepsi Max 📦 24 x 33 cl PET-flasker",
+  "pakning_usikker": false,
   "pris": 64.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1126,6 +1169,7 @@
    "antal udregnet fra samlet mængde"
   ],
   "overskrift": "Pepsi Max el. Faxe Kondi sodavand",
+  "pakning_usikker": false,
   "pris": 64.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1152,6 +1196,7 @@
    "flere pakninger: 6–20 stk"
   ],
   "overskrift": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster",
+  "pakning_usikker": false,
   "pris": 79.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1178,6 +1223,7 @@
    "max 6 kasser"
   ],
   "overskrift": "Pepsi Max 📦 24 x 33 cl PET-flasker",
+  "pakning_usikker": false,
   "pris": 64.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1205,6 +1251,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Pepsi, Faxe kondi, 7-up el. Booster",
+  "pakning_usikker": false,
   "pris": 10.0,
   "status": "måske",
   "stoerrelser_cl": [
@@ -1232,6 +1279,7 @@
    "flere pakninger: 6–20 stk"
   ],
   "overskrift": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster",
+  "pakning_usikker": false,
   "pris": 79.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1258,6 +1306,7 @@
    "max 4 kasser"
   ],
   "overskrift": "PEPSI MAX 24 x 33 cl. PET-flasker",
+  "pakning_usikker": false,
   "pris": 64.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1284,6 +1333,7 @@
    "antal udregnet fra samlet mængde"
   ],
   "overskrift": "Pepsi Max el. Faxe Kondi sodavand",
+  "pakning_usikker": false,
   "pris": 69.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1310,6 +1360,7 @@
    "flere pakninger: 6–20 stk"
   ],
   "overskrift": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster",
+  "pakning_usikker": false,
   "pris": 79.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1336,6 +1387,7 @@
    "max 4 kasser"
   ],
   "overskrift": "PEPSI MAX 24 x 33 cl. PET-flasker",
+  "pakning_usikker": false,
   "pris": 64.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1355,13 +1407,14 @@
   "enhedspris": 4.85,
   "foerst_set": "2026-12-16",
   "fra": "2026-12-18",
-  "id": "w7rkwaBviuQ0XohMi6Ewi",
+  "id": "GppxjCI9XDiG7uwE6ttV6",
   "literpris": 4.85,
   "maengde": 33,
   "noter": [
    "flere pakninger: 6–50 stk"
   ],
   "overskrift": "Pepsi Max, Faxe Kondi, Anarkist el. Booster",
+  "pakning_usikker": true,
   "pris": 79.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1388,6 +1441,7 @@
    "max 4 kasser"
   ],
   "overskrift": "PEPSI MAX 24 x 33 cl. PET-flasker",
+  "pakning_usikker": false,
   "pris": 64.99,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1416,6 +1470,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "FAXE KONDI ELLER PEPSI",
+  "pakning_usikker": false,
   "pris": 69.95,
   "status": "måske",
   "stoerrelser_cl": [
@@ -1443,6 +1498,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "FAXE KONDI ELLER PEPSI",
+  "pakning_usikker": false,
   "pris": 89.95,
   "status": "måske",
   "stoerrelser_cl": [
@@ -1470,6 +1526,7 @@
    "afhentningspris"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max",
+  "pakning_usikker": false,
   "pris": 69.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1496,6 +1553,7 @@
    "max 6 stk"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 75.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1520,6 +1578,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Øl eller sodavand",
+  "pakning_usikker": false,
   "pris": 49.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1546,6 +1605,7 @@
    "max 6 rammer"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 65.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1572,6 +1632,7 @@
    "max 72 stk"
   ],
   "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pakning_usikker": false,
   "pris": 3.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1596,6 +1657,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pakning_usikker": false,
   "pris": 72.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1622,6 +1684,7 @@
    "max 72 stk"
   ],
   "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pakning_usikker": false,
   "pris": 3.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1645,9 +1708,10 @@
   "literpris": 9.09,
   "maengde": 33,
   "noter": [
-   "max 72 stk"
+   "max 3 stk"
   ],
   "overskrift": "Pepsi Max eller Faxe Kondi",
+  "pakning_usikker": false,
   "pris": 72.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1676,6 +1740,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Faxe Kondi eller Pepsi",
+  "pakning_usikker": false,
   "pris": 69.0,
   "status": "måske",
   "stoerrelser_cl": [
@@ -1703,6 +1768,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Faxe Kondi eller Pepsi",
+  "pakning_usikker": false,
   "pris": 89.0,
   "status": "måske",
   "stoerrelser_cl": [
@@ -1727,6 +1793,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max, Heineken eller Royal øl",
+  "pakning_usikker": false,
   "pris": 99.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1739,20 +1806,21 @@
  },
  "Pepsi Max|SuperBrugsen|2026-12-18|2026-12-24|69.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde Sælges i hele for pakninger",
+  "beskrivelse": "Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
   "butik": "SuperBrugsen",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 8.71,
   "foerst_set": "2026-12-16",
   "fra": "2026-12-18",
-  "id": "OadAz6-ImXz-nY18KacKE",
+  "id": "RYAV9SCPJmdLgJ5hDbq2C",
   "literpris": 8.71,
   "maengde": 33,
   "noter": [
-   "max 6 pakker"
+   "max 6 stk"
   ],
   "overskrift": "Faxe Kondi eller Pepsi Max",
+  "pakning_usikker": false,
   "pris": 69.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1777,6 +1845,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Øl eller sodavand",
+  "pakning_usikker": false,
   "pris": 95.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1801,6 +1870,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Coca-Cola, Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 99.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1825,6 +1895,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Øl eller sodavandsmarked",
+  "pakning_usikker": false,
   "pris": 49.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1853,6 +1924,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Faxe Kondi Booster, Pepsi eller Faxe Kondi sodavand",
+  "pakning_usikker": false,
   "pris": 11.0,
   "status": "måske",
   "stoerrelser_cl": [
@@ -1878,6 +1950,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 85.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1902,6 +1975,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 69.95,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1926,6 +2000,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max sodavand",
+  "pakning_usikker": false,
   "pris": 69.95,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1950,6 +2025,7 @@
   "maengde": 33,
   "noter": [],
   "overskrift": "Faxe Kondi eller Pepsi Max so",
+  "pakning_usikker": false,
   "pris": 69.0,
   "status": "ja",
   "stoerrelser_cl": [
@@ -1976,6 +2052,7 @@
    "„flere varianter“, Pepsi Max ikke nævnt"
   ],
   "overskrift": "Pepsi, Faxe Kondi eller Ege",
+  "pakning_usikker": false,
   "pris": 99.0,
   "status": "måske",
   "stoerrelser_cl": [
