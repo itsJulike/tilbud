@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-22T21:52+01:00",
- "i_dag": "2026-12-22",
+ "opdateret": "2026-12-23T13:26+01:00",
+ "i_dag": "2026-12-23",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -114,10 +114,10 @@
      "fra": "2026-12-18",
      "til": "2026-12-24",
      "noter": [
-      "max 6 stk"
+      "max 6 pakker"
      ],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele for- pakninger",
      "gaelder_nu": true,
      "foerst_set": "2026-12-16"
     },
@@ -136,10 +136,10 @@
      "fra": "2026-12-18",
      "til": "2026-12-24",
      "noter": [
-      "max 6 pakker"
+      "max 6 stk"
      ],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele forpakninger",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
      "gaelder_nu": true,
      "foerst_set": "2026-12-16"
     },
@@ -162,6 +162,75 @@
      "beskrivelse": "Faxe Kondi eller Pepsi Max so: 20 - 24 x 0,33 l · Frit valg / Flere varianter",
      "gaelder_nu": true,
      "foerst_set": "2026-12-21"
+    },
+    {
+     "butik": "365discount",
+     "pris": 69.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 8.71,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 8.71,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 2.88,
+     "fra": "2026-12-27",
+     "til": "2026-12-31",
+     "noter": [
+      "max 6 pakker"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "Faxe Kondi eller                   Pepsi Max*: 24 x 33 cl. Literpris 8,71 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-23"
+    },
+    {
+     "butik": "SPAR",
+     "pris": 69.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 8.71,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 8.71,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 2.88,
+     "fra": "2026-12-27",
+     "til": "2026-12-31",
+     "noter": [
+      "max 4 rammer",
+      "afhentningspris"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "Faxe Kondi eller Pepsi: MAX. 4 RAMMER Faxe Kondi 0 Kalorier, Pepsi Max eller Faxe Kondi. Literpris 8,71. Afhentningspris. Sælges kun i hele rammer. Max. 4 rammer pr. kunde pr. dag. Herefter er prisen 117,95 + pant pr. ramme. 24 x 33 cl + pant",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-23"
+    },
+    {
+     "butik": "MENY",
+     "pris": 69.95,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 8.83,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 8.83,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 2.91,
+     "fra": "2026-12-27",
+     "til": "2026-12-31",
+     "noter": [
+      "max 4 rammer",
+      "afhentningspris",
+      "„flere varianter“, Pepsi Max ikke nævnt"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "FAXE KONDI ELLER PEPSI: Flere varianter. Literpris 8,83. Max. 4 rammer pr. kunde pr. dag. Herefter er prisen 117,95 + pant pr. ramme. Afhentningspris. Sælges kun i hele rammer",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-23"
     },
     {
      "butik": "REMA 1000",
@@ -208,6 +277,26 @@
      "foerst_set": "2026-12-14"
     },
     {
+     "butik": "føtex",
+     "pris": 85.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 10.73,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 10.73,
+     "pakning": "24 × 33 cl",
+     "type": "dåse",
+     "stykpris": 3.54,
+     "fra": "2026-12-27",
+     "til": "2026-12-31",
+     "noter": [],
+     "pakning_usikker": false,
+     "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. embl. Pr. liter 10,73",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-23"
+    },
+    {
      "butik": "Brugsen",
      "pris": 89.0,
      "antal": 24,
@@ -226,6 +315,28 @@
      "beskrivelse": "Faxe Kondi eller Pepsi Max: 24 x 33 cl. Literpris 11,24 + pant. 1 pakke",
      "gaelder_nu": true,
      "foerst_set": "2026-12-16"
+    },
+    {
+     "butik": "Løvbjerg",
+     "pris": 79.99,
+     "antal": 20,
+     "cl": 33,
+     "literpris": 12.12,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 12.12,
+     "pakning": "20 × 33 cl",
+     "type": "dåse",
+     "stykpris": 4.0,
+     "fra": "2026-12-27",
+     "til": "2026-12-31",
+     "noter": [
+      "flere pakninger: 6–20 stk"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster: Udvalgte varianter 33 cl/6/20 ds el. 50 cl/8 ds Pr ltr max 40,40 Excl pant",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-23"
     },
     {
      "butik": "Netto",
@@ -342,7 +453,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-16"
    },
-   "antal_nu": 3,
+   "antal_nu": 4,
    "tilbud": [
     {
      "butik": "Netto",
@@ -409,6 +520,50 @@
      "beskrivelse": "ARLA Kærgården: 200 g / stk. Pr. kg 94,75",
      "gaelder_nu": true,
      "foerst_set": "2026-12-03"
+    },
+    {
+     "butik": "Lidl",
+     "pris": 18.95,
+     "antal": 1,
+     "gram": 200,
+     "kilopris": 94.75,
+     "maengde": 200,
+     "enhed": "kg",
+     "enhedspris": 94.75,
+     "pakning": "200 g",
+     "type": "?",
+     "stykpris": 18.95,
+     "fra": "2026-09-30",
+     "til": "2027-12-31",
+     "noter": [
+      "Kærgården Let ikke nævnt"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "ARLA Kærgården: 200 g / stk. Pr. kg 94,75",
+     "gaelder_nu": true,
+     "foerst_set": "2026-12-23"
+    },
+    {
+     "butik": "Løvbjerg",
+     "pris": 18.99,
+     "antal": 1,
+     "gram": 200,
+     "kilopris": 94.95,
+     "maengde": 200,
+     "enhed": "kg",
+     "enhedspris": 94.95,
+     "pakning": "200 g",
+     "type": "?",
+     "stykpris": 18.99,
+     "fra": "2026-12-27",
+     "til": "2026-12-31",
+     "noter": [
+      "Kærgården Let ikke nævnt"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "Kærgården smør: ",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-23"
     }
    ]
   }
