@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 23/12/2026 kl. 13:26. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 23/12/2026 kl. 21:43. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -32,8 +32,8 @@ Opdateret 23/12/2026 kl. 13:26. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | **7,45** | 2,46 | Bilka | 59,00 | 24 × 33 cl | dåse | fre 18/12 – tor 24/12 | max 6 stk |
 | **8,21** | 2,71 | Bilka | 65,00 | 24 × 33 cl | dåse | fre 18/12 – tor 24/12 | max 6 rammer |
 | **8,21** | 2,71 | Netto | 65,00 | 24 × 33 cl | ? | lør 19/12 – ons 23/12 | max 6 rammer |
-| **8,71** | 2,88 | Kvickly | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 pakker |
-| **8,71** | 2,88 | SuperBrugsen | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 stk |
+| **8,71** | 2,88 | Kvickly | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 stk |
+| **8,71** | 2,88 | SuperBrugsen | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 pakker |
 | **8,71** | 2,88 | nemlig | 69,00 | 24 × 33 cl | ? | man 21/12 – lør 26/12 |  |
 | **9,09** | 3,00 | REMA 1000 | 3,00 | 33 cl | ? | søn 20/12 – ons 23/12 | max 72 stk |
 | **9,09** | 3,00 | REMA 1000 | 72,00 | 24 × 33 cl | ? | søn 20/12 – ons 23/12 | max 3 stk |
