@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 24/12/2026 kl. 13:35. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 24/12/2026 kl. 21:39. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -32,7 +32,7 @@ Opdateret 24/12/2026 kl. 13:35. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | **7,45** | 2,46 | Bilka | 59,00 | 24 × 33 cl | dåse | fre 18/12 – tor 24/12 | max 6 stk |
 | **8,21** | 2,71 | Bilka | 65,00 | 24 × 33 cl | dåse | fre 18/12 – tor 24/12 | max 6 rammer |
 | **8,71** | 2,88 | Kvickly | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 pakker |
-| **8,71** | 2,88 | SuperBrugsen | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 stk |
+| **8,71** | 2,88 | SuperBrugsen | 69,00 | 24 × 33 cl | ? | fre 18/12 – tor 24/12 | max 6 pakker |
 | **8,71** | 2,88 | nemlig | 69,00 | 24 × 33 cl | ? | man 21/12 – lør 26/12 |  |
 | **12,37** | 4,08 | Netto | 49,00 | 12 × 33 cl | flaske | tir 1/12 – tor 31/12 |  |
 | **12,37** | 4,08 | føtex | 49,00 | 12 × 33 cl | flaske | tir 1/12 – tor 31/12 |  |
@@ -45,6 +45,7 @@ Opdateret 24/12/2026 kl. 13:35. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | **8,71** | 2,88 | 365discount | 69,00 | 24 × 33 cl | ? | søn 27/12 – tor 31/12 | max 6 pakker |
 | **8,71** | 2,88 | SPAR | 69,00 | 24 × 33 cl | ? | søn 27/12 – tor 31/12 | max 4 rammer, afhentningspris |
 | **8,83** | 2,91 | MENY | 69,95 | 24 × 33 cl | ? | søn 27/12 – tor 31/12 | max 4 rammer, afhentningspris, „flere varianter“, Pepsi Max ikke nævnt |
+| **9,47** | 3,12 | LET-KØB | 75,00 | 24 × 33 cl | ? | man 28/12 – tor 31/12 | max 4 rammer, afhentningspris |
 | **10,73** | 3,54 | føtex | 85,00 | 24 × 33 cl | dåse | søn 27/12 – tor 31/12 |  |
 | **12,12** | 4,00 | Løvbjerg | 79,99 | 20 × 33 cl | dåse | søn 27/12 – tor 31/12 | flere pakninger: 6–20 stk |
 
@@ -60,10 +61,10 @@ Opdateret 24/12/2026 kl. 13:35. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | fre 25/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | lør 26/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | søn 27/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| man 28/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| tir 29/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| ons 30/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| tor 31/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| man 28/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| tir 29/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| ons 30/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| tor 31/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | fre 1/1 | Lidl | **94,75** | 18,95 | 200 g |  |
 | lør 2/1 | Lidl | **94,75** | 18,95 | 200 g |  |
 | søn 3/1 | Lidl | **94,75** | 18,95 | 200 g |  |
@@ -83,6 +84,7 @@ Opdateret 24/12/2026 kl. 13:35. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Kr/kg | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
+| **90,00** | 18,00 | LET-KØB | 18,00 | 200 g | ? | man 28/12 – tor 31/12 |  |
 | **94,95** | 18,99 | Løvbjerg | 18,99 | 200 g | ? | søn 27/12 – tor 31/12 | Kærgården Let ikke nævnt |
 
 ---

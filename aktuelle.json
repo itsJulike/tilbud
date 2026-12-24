@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T13:35+01:00",
+ "opdateret": "2026-12-24T21:39+01:00",
  "i_dag": "2026-12-24",
  "varer": [
   {
@@ -114,10 +114,10 @@
      "fra": "2026-12-18",
      "til": "2026-12-24",
      "noter": [
-      "max 6 stk"
+      "max 6 pakker"
      ],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele forpakninger",
      "gaelder_nu": true,
      "foerst_set": "2026-12-16"
     },
@@ -159,7 +159,7 @@
       "max 6 pakker"
      ],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max*: Maks. 6 pakker pr. kunde Sælges i hele forpakninger Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke.",
+     "beskrivelse": "Faxe Kondi eller                   Pepsi Max*: 24 x 33 cl. Literpris 8,71 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
      "gaelder_nu": false,
      "foerst_set": "2026-12-23"
     },
@@ -209,6 +209,29 @@
      "beskrivelse": "FAXE KONDI ELLER PEPSI: Flere varianter. Literpris 8,83. Max. 4 rammer pr. kunde pr. dag. Herefter er prisen 117,95 + pant pr. ramme. Afhentningspris. Sælges kun i hele rammer",
      "gaelder_nu": false,
      "foerst_set": "2026-12-23"
+    },
+    {
+     "butik": "LET-KØB",
+     "pris": 75.0,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 9.47,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 9.47,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 3.12,
+     "fra": "2026-12-28",
+     "til": "2026-12-31",
+     "noter": [
+      "max 4 rammer",
+      "afhentningspris"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "Faxe Kondi eller Pepsi: Faxe Kondi 0 Kalorier, Pepsi Max eller Faxe Kondi. Literpris 9,47. Max. 4 rammer pr. kunde pr. dag. Herefter er prisen 117,95 + pant pr. ramme. Afhentningspris. Sælges kun i hele rammer + pant 24 x 33 cl",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-24"
     },
     {
      "butik": "føtex",
@@ -347,6 +370,26 @@
    },
    "antal_nu": 3,
    "tilbud": [
+    {
+     "butik": "LET-KØB",
+     "pris": 18.0,
+     "antal": 1,
+     "gram": 200,
+     "kilopris": 90.0,
+     "maengde": 200,
+     "enhed": "kg",
+     "enhedspris": 90.0,
+     "pakning": "200 g",
+     "type": "?",
+     "stykpris": 18.0,
+     "fra": "2026-12-28",
+     "til": "2026-12-31",
+     "noter": [],
+     "pakning_usikker": false,
+     "beskrivelse": "Kærgården: Original eller Let. 200 g. Kg pris 90,00 Pr. stk.",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-24"
+    },
     {
      "butik": "Lidl",
      "pris": 18.95,
