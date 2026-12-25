@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-24T21:39+01:00",
- "i_dag": "2026-12-24",
+ "opdateret": "2026-12-25T13:21+01:00",
+ "i_dag": "2026-12-25",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -10,117 +10,27 @@
    "alarm_max_pris": null,
    "normal_literpris": 14.9,
    "billigst_nu": {
-    "butik": "Bilka",
-    "pris": 59.0,
+    "butik": "nemlig",
+    "pris": 69.0,
     "antal": 24,
     "cl": 33,
-    "literpris": 7.45,
+    "literpris": 8.71,
     "maengde": 33,
     "enhed": "l",
-    "enhedspris": 7.45,
+    "enhedspris": 8.71,
     "pakning": "24 × 33 cl",
-    "type": "dåse",
-    "stykpris": 2.46,
-    "fra": "2026-12-18",
-    "til": "2026-12-24",
-    "noter": [
-     "max 6 stk"
-    ],
+    "type": "?",
+    "stykpris": 2.88,
+    "fra": "2026-12-21",
+    "til": "2026-12-26",
+    "noter": [],
     "pakning_usikker": false,
-    "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 7.45",
+    "beskrivelse": "Faxe Kondi eller Pepsi Max so: 20 - 24 x 0,33 l · Frit valg / Flere varianter",
     "gaelder_nu": true,
-    "foerst_set": "2026-12-18"
+    "foerst_set": "2026-12-21"
    },
-   "antal_nu": 8,
+   "antal_nu": 4,
    "tilbud": [
-    {
-     "butik": "Bilka",
-     "pris": 59.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 7.45,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 7.45,
-     "pakning": "24 × 33 cl",
-     "type": "dåse",
-     "stykpris": 2.46,
-     "fra": "2026-12-18",
-     "til": "2026-12-24",
-     "noter": [
-      "max 6 stk"
-     ],
-     "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 7.45",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-18"
-    },
-    {
-     "butik": "Bilka",
-     "pris": 65.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.21,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.21,
-     "pakning": "24 × 33 cl",
-     "type": "dåse",
-     "stykpris": 2.71,
-     "fra": "2026-12-18",
-     "til": "2026-12-24",
-     "noter": [
-      "max 6 rammer"
-     ],
-     "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. Embl. Pr. liter 8.21 FRIT VALG MAX. 6 RAMMER TIL DENNE PRIS",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-16"
-    },
-    {
-     "butik": "Kvickly",
-     "pris": 69.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.71,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.71,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 2.88,
-     "fra": "2026-12-18",
-     "til": "2026-12-24",
-     "noter": [
-      "max 6 pakker"
-     ],
-     "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele for- pakninger",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-16"
-    },
-    {
-     "butik": "SuperBrugsen",
-     "pris": 69.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 8.71,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 8.71,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 2.88,
-     "fra": "2026-12-18",
-     "til": "2026-12-24",
-     "noter": [
-      "max 6 pakker"
-     ],
-     "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max: Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke. Begrænset parti. Maks. 6 pakker pr. kunde. Sælges i hele forpakninger",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-16"
-    },
     {
      "butik": "nemlig",
      "pris": 69.0,
