@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 25/12/2026 kl. 21:34. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 26/12/2026 kl. 12:46. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -10,7 +10,6 @@ Opdateret 25/12/2026 kl. 21:34. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Dag | Billigst | Kr/l | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| fre 25/12 | nemlig | **8,71** | 2,88 | 24 × 33 cl | Netto 12,37 kr/l (12 × 33 cl) |
 | lør 26/12 | nemlig | **8,71** | 2,88 | 24 × 33 cl | Netto 12,37 kr/l (12 × 33 cl) |
 | søn 27/12 | 365discount | **8,71** | 2,88 | 24 × 33 cl | SPAR 8,71 kr/l (24 × 33 cl) |
 | man 28/12 | 365discount | **8,71** | 2,88 | 24 × 33 cl | SPAR 8,71 kr/l (24 × 33 cl) |
@@ -24,6 +23,7 @@ Opdateret 25/12/2026 kl. 21:34. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | tir 5/1 | – | | | | |
 | ons 6/1 | – | | | | |
 | tor 7/1 | – | | | | |
+| fre 8/1 | – | | | | |
 
 ### Gælder nu
 
@@ -53,7 +53,6 @@ Opdateret 25/12/2026 kl. 21:34. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Dag | Billigst | Kr/kg | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| fre 25/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | lør 26/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | søn 27/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | man 28/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
@@ -67,6 +66,7 @@ Opdateret 25/12/2026 kl. 21:34. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | tir 5/1 | Lidl | **94,75** | 18,95 | 200 g |  |
 | ons 6/1 | Lidl | **94,75** | 18,95 | 200 g |  |
 | tor 7/1 | Lidl | **94,75** | 18,95 | 200 g |  |
+| fre 8/1 | Lidl | **94,75** | 18,95 | 200 g |  |
 
 ### Gælder nu
 
