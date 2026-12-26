@@ -861,20 +861,20 @@
  },
  "Pepsi Max|365discount|2026-12-27|2026-12-31|69.0|24|33": {
   "antal": 24,
-  "beskrivelse": "24 x 33 cl. Literpris 8,71 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
+  "beskrivelse": "Maks. 6 pakker pr. kunde Sælges i hele forpakninger Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke.",
   "butik": "365discount",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 8.71,
   "foerst_set": "2026-12-23",
   "fra": "2026-12-27",
-  "id": "kPzLUGed3UR_hWTVhxQKL",
+  "id": "36DqoEO4KyoKwUdMdluGk",
   "literpris": 8.71,
   "maengde": 33,
   "noter": [
    "max 6 pakker"
   ],
-  "overskrift": "Faxe Kondi eller                   Pepsi Max*",
+  "overskrift": "Faxe Kondi eller Pepsi Max*",
   "pakning_usikker": false,
   "pris": 69.0,
   "status": "ja",
