@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 27/12/2026 kl. 12:53. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 27/12/2026 kl. 20:48. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -46,16 +46,16 @@ Opdateret 27/12/2026 kl. 12:53. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 ## 🧈 Kærgården Let
 
-> **Billigst lige nu:** 94,75 kr/kg (18,95 kr/stk) hos Lidl – 200 g for 18,95 kr, søn 3/5 – tor 31/12
+> **Billigst lige nu:** 50,00 kr/kg (10,00 kr/stk) hos nemlig – 200 g for 10,00 kr, søn 27/12 – ons 30/12
 
 ### Dag for dag
 
 | Dag | Billigst | Kr/kg | Kr/stk | Pakning | Næstbedst |
 |---|---|---:|---:|---|---|
-| søn 27/12 | Lidl | **94,75** | 18,95 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| man 28/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| tir 29/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
-| ons 30/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| søn 27/12 | nemlig | **50,00** | 10,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
+| man 28/12 | nemlig | **50,00** | 10,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
+| tir 29/12 | nemlig | **50,00** | 10,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
+| ons 30/12 | nemlig | **50,00** | 10,00 | 200 g | LET-KØB 90,00 kr/kg (200 g) |
 | tor 31/12 | LET-KØB | **90,00** | 18,00 | 200 g | Lidl 94,75 kr/kg (200 g) |
 | fre 1/1 | Lidl | **94,75** | 18,95 | 200 g |  |
 | lør 2/1 | Lidl | **94,75** | 18,95 | 200 g |  |
@@ -71,6 +71,7 @@ Opdateret 27/12/2026 kl. 12:53. Data fra eTilbudsavis. Sorteret efter pris pr. l
 
 | Kr/kg | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
+| **50,00** | 10,00 | nemlig | 10,00 | 200 g | ? | søn 27/12 – ons 30/12 | „flere varianter“, Kærgården Let ikke nævnt |
 | **94,75** | 18,95 | Lidl | 18,95 | 200 g | ? | søn 3/5 – tor 31/12 | Kærgården Let ikke nævnt |
 | **94,75** | 18,95 | Lidl | 18,95 | 200 g | ? | ons 30/9 – tor 31/12 | Kærgården Let ikke nævnt |
 | **94,75** | 18,95 | Lidl | 18,95 | 200 g | ? | ons 30/9 – fre 31/12 | Kærgården Let ikke nævnt |

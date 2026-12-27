@@ -782,6 +782,33 @@
   "type": "?",
   "vare": "Kærgården Let"
  },
+ "Kærgården Let|nemlig|2026-12-27|2026-12-30|10.0|1|200": {
+  "antal": 1,
+  "beskrivelse": "200 g · Frit valg / Flere varianter · 50,00 kr./kg",
+  "butik": "nemlig",
+  "enhed": "kg",
+  "enhedspris": 50.0,
+  "foerst_set": "2026-12-27",
+  "fra": "2026-12-27",
+  "gram": 200,
+  "id": "I0uj-33SdpRALhmbAzRv6",
+  "kilopris": 50.0,
+  "maengde": 200,
+  "noter": [
+   "„flere varianter“, Kærgården Let ikke nævnt"
+  ],
+  "overskrift": "Kærgården",
+  "pakning_usikker": false,
+  "pris": 10.0,
+  "status": "måske",
+  "stoerrelser_g": [
+   200
+  ],
+  "stykpris": 10.0,
+  "til": "2026-12-30",
+  "type": "?",
+  "vare": "Kærgården Let"
+ },
  "Pepsi Max|365discount|2026-11-19|2026-11-25|89.0|24|33": {
   "antal": 24,
   "beskrivelse": "24 x 33 cl. Literpris 11,24 + pant. 1 pakke",
@@ -1622,7 +1649,7 @@
   "enhedspris": 12.12,
   "foerst_set": "2026-12-23",
   "fra": "2026-12-27",
-  "id": "4gAbS1zY95oGeh98Vkr3I",
+  "id": "XPGAk0gFiyKJpgMb8-smY",
   "literpris": 12.12,
   "maengde": 33,
   "noter": [

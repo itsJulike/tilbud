@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-27T12:53+01:00",
+ "opdateret": "2026-12-27T20:48+01:00",
  "i_dag": "2026-12-27",
  "varer": [
   {
@@ -239,29 +239,51 @@
    "alarm_max_pris": 15.0,
    "normal_literpris": null,
    "billigst_nu": {
-    "butik": "Lidl",
-    "pris": 18.95,
+    "butik": "nemlig",
+    "pris": 10.0,
     "antal": 1,
     "gram": 200,
-    "kilopris": 94.75,
+    "kilopris": 50.0,
     "maengde": 200,
     "enhed": "kg",
-    "enhedspris": 94.75,
+    "enhedspris": 50.0,
     "pakning": "200 g",
     "type": "?",
-    "stykpris": 18.95,
-    "fra": "2026-05-03",
-    "til": "2026-12-31",
+    "stykpris": 10.0,
+    "fra": "2026-12-27",
+    "til": "2026-12-30",
     "noter": [
-     "Kærgården Let ikke nævnt"
+     "„flere varianter“, Kærgården Let ikke nævnt"
     ],
     "pakning_usikker": false,
-    "beskrivelse": "ARLA Kærgården: 200 g / stk. Pr. kg 94,75 Fast lav pris",
+    "beskrivelse": "Kærgården: 200 g · Frit valg / Flere varianter · 50,00 kr./kg",
     "gaelder_nu": true,
-    "foerst_set": "2026-11-26"
+    "foerst_set": "2026-12-27"
    },
-   "antal_nu": 4,
+   "antal_nu": 5,
    "tilbud": [
+    {
+     "butik": "nemlig",
+     "pris": 10.0,
+     "antal": 1,
+     "gram": 200,
+     "kilopris": 50.0,
+     "maengde": 200,
+     "enhed": "kg",
+     "enhedspris": 50.0,
+     "pakning": "200 g",
+     "type": "?",
+     "stykpris": 10.0,
+     "fra": "2026-12-27",
+     "til": "2026-12-30",
+     "noter": [
+      "„flere varianter“, Kærgården Let ikke nævnt"
+     ],
+     "pakning_usikker": false,
+     "beskrivelse": "Kærgården: 200 g · Frit valg / Flere varianter · 50,00 kr./kg",
+     "gaelder_nu": true,
+     "foerst_set": "2026-12-27"
+    },
     {
      "butik": "LET-KØB",
      "pris": 18.0,
