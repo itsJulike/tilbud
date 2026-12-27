@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-26T20:25+01:00",
- "i_dag": "2026-12-26",
+ "opdateret": "2026-12-27T12:53+01:00",
+ "i_dag": "2026-12-27",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -10,46 +10,50 @@
    "alarm_max_pris": null,
    "normal_literpris": 14.9,
    "billigst_nu": {
-    "butik": "nemlig",
-    "pris": 69.0,
+    "butik": "Løvbjerg",
+    "pris": 64.99,
     "antal": 24,
     "cl": 33,
-    "literpris": 8.71,
+    "literpris": 8.21,
     "maengde": 33,
     "enhed": "l",
-    "enhedspris": 8.71,
+    "enhedspris": 8.21,
     "pakning": "24 × 33 cl",
-    "type": "?",
-    "stykpris": 2.88,
-    "fra": "2026-12-21",
-    "til": "2026-12-26",
-    "noter": [],
+    "type": "flaske",
+    "stykpris": 2.71,
+    "fra": "2026-12-25",
+    "til": "2026-12-29",
+    "noter": [
+     "max 4 kasser"
+    ],
     "pakning_usikker": false,
-    "beskrivelse": "Faxe Kondi eller Pepsi Max so: 20 - 24 x 0,33 l · Frit valg / Flere varianter",
+    "beskrivelse": "PEPSI MAX 24 x 33 cl. PET-flasker: 🚨🔥 JA TAK – PALLESALG 🔥🚨 💙PEPSI MAX TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til nytår! Vi har et knaldgodt tilbud på Pepsi Max – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING SØNDAG TIL TIRSDAG SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
     "gaelder_nu": true,
-    "foerst_set": "2026-12-21"
+    "foerst_set": "2026-12-27"
    },
-   "antal_nu": 4,
+   "antal_nu": 8,
    "tilbud": [
     {
-     "butik": "nemlig",
-     "pris": 69.0,
+     "butik": "Løvbjerg",
+     "pris": 64.99,
      "antal": 24,
      "cl": 33,
-     "literpris": 8.71,
+     "literpris": 8.21,
      "maengde": 33,
      "enhed": "l",
-     "enhedspris": 8.71,
+     "enhedspris": 8.21,
      "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 2.88,
-     "fra": "2026-12-21",
-     "til": "2026-12-26",
-     "noter": [],
+     "type": "flaske",
+     "stykpris": 2.71,
+     "fra": "2026-12-25",
+     "til": "2026-12-29",
+     "noter": [
+      "max 4 kasser"
+     ],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max so: 20 - 24 x 0,33 l · Frit valg / Flere varianter",
+     "beskrivelse": "PEPSI MAX 24 x 33 cl. PET-flasker: 🚨🔥 JA TAK – PALLESALG 🔥🚨 💙PEPSI MAX TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til nytår! Vi har et knaldgodt tilbud på Pepsi Max – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING SØNDAG TIL TIRSDAG SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
      "gaelder_nu": true,
-     "foerst_set": "2026-12-21"
+     "foerst_set": "2026-12-27"
     },
     {
      "butik": "365discount",
@@ -69,8 +73,8 @@
       "max 6 pakker"
      ],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max*: Maks. 6 pakker pr. kunde Sælges i hele forpakninger Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke.",
-     "gaelder_nu": false,
+     "beskrivelse": "Faxe Kondi eller                   Pepsi Max*: 24 x 33 cl. Literpris 8,71 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
+     "gaelder_nu": true,
      "foerst_set": "2026-12-23"
     },
     {
@@ -93,7 +97,7 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "Faxe Kondi eller Pepsi: MAX. 4 RAMMER Faxe Kondi 0 Kalorier, Pepsi Max eller Faxe Kondi. Literpris 8,71. Afhentningspris. Sælges kun i hele rammer. Max. 4 rammer pr. kunde pr. dag. Herefter er prisen 117,95 + pant pr. ramme. 24 x 33 cl + pant",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-23"
     },
     {
@@ -117,7 +121,7 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "FAXE KONDI ELLER PEPSI: Flere varianter. Literpris 8,83. Max. 4 rammer pr. kunde pr. dag. Herefter er prisen 117,95 + pant pr. ramme. Afhentningspris. Sælges kun i hele rammer",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-23"
     },
     {
@@ -160,7 +164,7 @@
      "noter": [],
      "pakning_usikker": false,
      "beskrivelse": "Faxe Kondi eller Pepsi Max sodavand: 24x33 cl. ds. Gælder kun lukkede forpakninger. Ekskl. embl. Pr. liter 10,73",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-23"
     },
     {
@@ -182,7 +186,7 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "Pepsi Max, Faxe Kondi, Royal øl, Anarkist el. Booster: Udvalgte varianter 33 cl/6/20 ds el. 50 cl/8 ds Pr ltr max 40,40 Excl pant",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-23"
     },
     {
@@ -224,28 +228,6 @@
      "beskrivelse": "Øl eller sodavandsmarked: 12x33 cl. Pet. Faxe Kondi eller Pepsi Max. 12x33 cl. ds. Royal Pilsner eller Classic. Ekskl. embl. Gælder kun lukkede forpakninger. Pr. liter 12,37",
      "gaelder_nu": true,
      "foerst_set": "2026-11-25"
-    },
-    {
-     "butik": "nemlig",
-     "pris": 99.0,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 12.5,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 12.5,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 4.12,
-     "fra": "2026-12-21",
-     "til": "2026-12-26",
-     "noter": [
-      "„flere varianter“, Pepsi Max ikke nævnt"
-     ],
-     "pakning_usikker": false,
-     "beskrivelse": "Pepsi, Faxe Kondi eller Ege: 24 x 0,33 l · Frit valg / Flere varianter · 3,96 kr./stk",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-21"
     }
    ]
   },
@@ -278,7 +260,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-11-26"
    },
-   "antal_nu": 3,
+   "antal_nu": 4,
    "tilbud": [
     {
      "butik": "LET-KØB",
@@ -385,7 +367,7 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "Kærgården smør: ",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-23"
     }
    ]

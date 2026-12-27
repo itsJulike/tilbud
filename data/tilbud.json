@@ -302,7 +302,7 @@
   "foerst_set": "2026-12-23",
   "fra": "2026-12-27",
   "gram": 200,
-  "id": "JosorZ9lt81M5ebEbzHDL",
+  "id": "JIyDaNnGhLYlVbb-FsKnf",
   "kilopris": 94.95,
   "maengde": 200,
   "noter": [
@@ -861,20 +861,20 @@
  },
  "Pepsi Max|365discount|2026-12-27|2026-12-31|69.0|24|33": {
   "antal": 24,
-  "beskrivelse": "Maks. 6 pakker pr. kunde Sælges i hele forpakninger Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke.",
+  "beskrivelse": "24 x 33 cl. Literpris 8,71 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
   "butik": "365discount",
   "cl": 33,
   "enhed": "l",
   "enhedspris": 8.71,
   "foerst_set": "2026-12-23",
   "fra": "2026-12-27",
-  "id": "36DqoEO4KyoKwUdMdluGk",
+  "id": "kPzLUGed3UR_hWTVhxQKL",
   "literpris": 8.71,
   "maengde": 33,
   "noter": [
    "max 6 pakker"
   ],
-  "overskrift": "Faxe Kondi eller Pepsi Max*",
+  "overskrift": "Faxe Kondi eller                   Pepsi Max*",
   "pakning_usikker": false,
   "pris": 69.0,
   "status": "ja",
@@ -1583,6 +1583,33 @@
   ],
   "stykpris": 2.71,
   "til": "2026-12-21",
+  "type": "flaske",
+  "vare": "Pepsi Max"
+ },
+ "Pepsi Max|Løvbjerg|2026-12-25|2026-12-29|64.99|24|33": {
+  "antal": 24,
+  "beskrivelse": "🚨🔥 JA TAK – PALLESALG 🔥🚨 💙PEPSI MAX TIL EN VANVITTIG PRIS 💙 Nu er det tid til at fylde lageret op til nytår! Vi har et knaldgodt tilbud på Pepsi Max – og selvfølgelig til en rigtig Løvbjerg-pris! 😍 🥤 PEPSI MAX 📦 24 x 33 cl. PET-flasker 💥 JA TAK PRIS 💥 🤯 KUN 64,99 KR. PR. KASSE! 🤯 + pant ❌ Normalpris 114,99 kr. 🔥 SPAR 50,00 KR. PR. KASSE! 😱 Kun 2,71 kr. pr. flaske! ⚠️ MAX 4 KASSER PR. KUNDE 📅 AFHENTNING SØNDAG TIL TIRSDAG SKRIV JA TAK + ANTAL KASSER VI SES I LØVBJERG HORSENS ❤️",
+  "butik": "Løvbjerg",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.21,
+  "foerst_set": "2026-12-27",
+  "fra": "2026-12-25",
+  "id": "8hosOl0loW_HCmWm5Lvle",
+  "literpris": 8.21,
+  "maengde": 33,
+  "noter": [
+   "max 4 kasser"
+  ],
+  "overskrift": "PEPSI MAX 24 x 33 cl. PET-flasker",
+  "pakning_usikker": false,
+  "pris": 64.99,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.71,
+  "til": "2026-12-29",
   "type": "flaske",
   "vare": "Pepsi Max"
  },
