@@ -1640,6 +1640,33 @@
   "type": "flaske",
   "vare": "Pepsi Max"
  },
+ "Pepsi Max|Løvbjerg|2026-12-27|2026-12-29|64.99|24|33": {
+  "antal": 24,
+  "beskrivelse": "🥤🔥 BESTIL OG HENT! – JA TAK PÅ PEPSI MAX ELLER FAXE KONDI ! 🔥🥤 ✔️ DETTE TILBUD FINDES I BUTIKKEN TIL SAMME PRIS ✔️ ♥️OBS DER ER IKKE BLEVET LEVERET PEPSI MAX MED LIME♥️ 😍 Så er det tid til at fylde køleskabet op! 😍 🥤 Pepsi Max el. Faxe kondi 📦 24 x 33 cl PET-flasker ✨ KUN 64,99 KR. PR. KASSE + PANT ✨ 🚨 MAX. 6 KASSER PR. KUNDE 📅 AFHENTNING MANDAG ELLER TIRSDAG PÅ TORVET FORAN GRØNTEN♥️ VI SES I LØVBJERG TRØJBORG ♥️",
+  "butik": "Løvbjerg",
+  "cl": 33,
+  "enhed": "l",
+  "enhedspris": 8.21,
+  "foerst_set": "2026-12-28",
+  "fra": "2026-12-27",
+  "id": "DVtl9pLP40dApbx7SsEBW",
+  "literpris": 8.21,
+  "maengde": 33,
+  "noter": [
+   "max 6 kasser"
+  ],
+  "overskrift": "Pepsi Max 📦 24 x 33 cl PET-flasker",
+  "pakning_usikker": false,
+  "pris": 64.99,
+  "status": "ja",
+  "stoerrelser_cl": [
+   33
+  ],
+  "stykpris": 2.71,
+  "til": "2026-12-29",
+  "type": "flaske",
+  "vare": "Pepsi Max"
+ },
  "Pepsi Max|Løvbjerg|2026-12-27|2026-12-31|79.99|20|33": {
   "antal": 20,
   "beskrivelse": "Udvalgte varianter 33 cl/6/20 ds el. 50 cl/8 ds Pr ltr max 40,40 Excl pant",
