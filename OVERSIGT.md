@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 30/12/2026 kl. 13:56. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 30/12/2026 kl. 22:25. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -13,17 +13,17 @@ Opdateret 30/12/2026 kl. 13:56. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | ons 30/12 | 365discount | **8,71** | 2,88 | 24 × 33 cl | SPAR 8,71 kr/l (24 × 33 cl) |
 | tor 31/12 | 365discount | **8,71** | 2,88 | 24 × 33 cl | SPAR 8,71 kr/l (24 × 33 cl) |
 | fre 1/1 | 365discount | **11,24** | 3,71 | 24 × 33 cl | føtex 16,67 kr/l (18 × 33 cl) |
-| lør 2/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
-| søn 3/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
-| man 4/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
-| tir 5/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
-| ons 6/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
-| tor 7/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
-| fre 8/1 | SPAR | **10,09** | 3,33 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
-| lør 9/1 | SPAR | **10,09** | 3,33 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
-| søn 10/1 | SPAR | **10,09** | 3,33 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
-| man 11/1 | SPAR | **10,09** | 3,33 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
-| tir 12/1 | SPAR | **10,09** | 3,33 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
+| lør 2/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
+| søn 3/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
+| man 4/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
+| tir 5/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
+| ons 6/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
+| tor 7/1 | Løvbjerg | **8,54** | 2,82 | 24 × 33 cl | Min Købmand 10,09 kr/l (24 × 33 cl) |
+| fre 8/1 | Min Købmand | **10,09** | 3,33 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
+| lør 9/1 | Min Købmand | **10,09** | 3,33 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
+| søn 10/1 | Min Købmand | **10,09** | 3,33 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
+| man 11/1 | Min Købmand | **10,09** | 3,33 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
+| tir 12/1 | Min Købmand | **10,09** | 3,33 | 24 × 33 cl | SPAR 10,09 kr/l (24 × 33 cl) |
 
 ### Gælder nu
 
@@ -43,14 +43,14 @@ Opdateret 30/12/2026 kl. 13:56. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | Kr/l | Kr/stk | Butik | Pris | Pakning | Type | Periode | Noter |
 |---:|---:|---|---:|---|:-:|---|---|
 | **8,54** | 2,82 | Løvbjerg | 67,67 | 24 × 33 cl | dåse | lør 2/1 – tor 7/1 | antal udregnet fra samlet mængde |
-| **10,09** | 3,33 | SPAR | 79,95 | 24 × 33 cl | ? | lør 2/1 – søn 31/1 |  |
 | **10,09** | 3,33 | Min Købmand | 79,95 | 24 × 33 cl | ? | lør 2/1 – søn 31/1 | afhentningspris |
+| **10,09** | 3,33 | SPAR | 79,95 | 24 × 33 cl | ? | lør 2/1 – søn 31/1 |  |
 | **11,24** | 3,71 | 365discount | 89,00 | 24 × 33 cl | ? | fre 1/1 – ons 6/1 |  |
 | **16,67** | 5,50 | føtex | 99,00 | 18 × 33 cl | dåse | fre 1/1 – tor 14/1 |  |
-| **19,75** | 9,88 | SuperBrugsen | 79,00 | 8 × 50 cl | ? | fre 1/1 – søn 31/1 |  |
 | **19,75** | 9,88 | Kvickly | 79,00 | 8 × 50 cl | ? | fre 1/1 – søn 31/1 |  |
-| **158,00** | 79,00 | SuperBrugsen | 79,00 | 50 cl | ? | fre 1/1 – tor 14/1 |  |
+| **19,75** | 9,88 | SuperBrugsen | 79,00 | 8 × 50 cl | ? | fre 1/1 – søn 31/1 |  |
 | **158,00** | 79,00 | Kvickly | 79,00 | 50 cl | ? | fre 1/1 – tor 14/1 |  |
+| **158,00** | 79,00 | SuperBrugsen | 79,00 | 50 cl | ? | fre 1/1 – tor 14/1 |  |
 
 ## 🧈 Kærgården Let
 

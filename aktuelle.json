@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T13:56+01:00",
+ "opdateret": "2026-12-30T22:25+01:00",
  "i_dag": "2026-12-30",
  "varer": [
   {
@@ -27,7 +27,7 @@
      "max 6 pakker"
     ],
     "pakning_usikker": false,
-    "beskrivelse": "Faxe Kondi eller Pepsi Max*: Maks. 6 pakker pr. kunde Sælges i hele forpakninger Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke.",
+    "beskrivelse": "Faxe Kondi eller                   Pepsi Max*: 24 x 33 cl. Literpris 8,71 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
     "gaelder_nu": true,
     "foerst_set": "2026-12-23"
    },
@@ -73,7 +73,7 @@
       "max 6 pakker"
      ],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max*: Maks. 6 pakker pr. kunde Sælges i hele forpakninger Flere varianter. 24 x 33 cl. Literpris 8,71 + pant. 1 pakke.",
+     "beskrivelse": "Faxe Kondi eller                   Pepsi Max*: 24 x 33 cl. Literpris 8,71 + pant. Maks. 6 pakker pr. kunde. 1 pakke",
      "gaelder_nu": true,
      "foerst_set": "2026-12-23"
     },
@@ -148,26 +148,6 @@
      "foerst_set": "2026-12-24"
     },
     {
-     "butik": "SPAR",
-     "pris": 79.95,
-     "antal": 24,
-     "cl": 33,
-     "literpris": 10.09,
-     "maengde": 33,
-     "enhed": "l",
-     "enhedspris": 10.09,
-     "pakning": "24 × 33 cl",
-     "type": "?",
-     "stykpris": 3.33,
-     "fra": "2027-01-02",
-     "til": "2027-01-31",
-     "noter": [],
-     "pakning_usikker": false,
-     "beskrivelse": "Pepsi Max, Faxe Kondi, Royal Classic, Royal Pilsner eller Faxe Kondi Booster: Ikke egnet til børn Faxe Kondi 24 x 33 cl, Pepsi Max 20 x 33 cl, Royal Classic eller Royal Pilsner 18 x 33 cl eller Faxe Kondi Booster 8 x 50 cl. Max. literpris 19,99. Sælges kun i hele rammer. Pr. ramme + pant",
-     "gaelder_nu": false,
-     "foerst_set": "2026-12-30"
-    },
-    {
      "butik": "Min Købmand",
      "pris": 79.95,
      "antal": 24,
@@ -186,6 +166,26 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "Pepsi Max, Faxe Kondi, Royal Classic, Royal Pilsner eller Faxe Kondi Booster: IKKE EGNET TIL BØRN Faxe Kondi 24 x 33 cl, Pepsi Max 20 x 33 cl, Royal Classic eller Royal Pilsner 18 x 33 cl eller Faxe Kondi Booster 8 x 50 cl. Max. literpris 19,99. Afhentningspris. + pant.",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-30"
+    },
+    {
+     "butik": "SPAR",
+     "pris": 79.95,
+     "antal": 24,
+     "cl": 33,
+     "literpris": 10.09,
+     "maengde": 33,
+     "enhed": "l",
+     "enhedspris": 10.09,
+     "pakning": "24 × 33 cl",
+     "type": "?",
+     "stykpris": 3.33,
+     "fra": "2027-01-02",
+     "til": "2027-01-31",
+     "noter": [],
+     "pakning_usikker": false,
+     "beskrivelse": "Pepsi Max, Faxe Kondi, Royal Classic, Royal Pilsner eller Faxe Kondi Booster: Ikke egnet til børn Faxe Kondi 24 x 33 cl, Pepsi Max 20 x 33 cl, Royal Classic eller Royal Pilsner 18 x 33 cl eller Faxe Kondi Booster 8 x 50 cl. Max. literpris 19,99. Sælges kun i hele rammer. Pr. ramme + pant",
      "gaelder_nu": false,
      "foerst_set": "2026-12-30"
     },
@@ -225,7 +225,7 @@
      "til": "2027-01-06",
      "noter": [],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max*: 18-24 x 33 cl. Literpris maks. 14,98 + pant. 1 pakke",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max*: 24-pak 18-pak Sælges i hele forpakninger 18-24 x 33 cl. Literpris maks. 14,98 + pant. 1 pakke.",
      "gaelder_nu": false,
      "foerst_set": "2026-12-30"
     },
@@ -312,26 +312,6 @@
      "foerst_set": "2026-12-30"
     },
     {
-     "butik": "SuperBrugsen",
-     "pris": 79.0,
-     "antal": 8,
-     "cl": 50,
-     "literpris": 19.75,
-     "maengde": 50,
-     "enhed": "l",
-     "enhedspris": 19.75,
-     "pakning": "8 × 50 cl",
-     "type": "?",
-     "stykpris": 9.88,
-     "fra": "2027-01-01",
-     "til": "2027-01-31",
-     "noter": [],
-     "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke",
-     "gaelder_nu": false,
-     "foerst_set": "2026-12-30"
-    },
-    {
      "butik": "Kvickly",
      "pris": 79.0,
      "antal": 8,
@@ -354,20 +334,20 @@
     {
      "butik": "SuperBrugsen",
      "pris": 79.0,
-     "antal": 1,
+     "antal": 8,
      "cl": 50,
-     "literpris": 158.0,
+     "literpris": 19.75,
      "maengde": 50,
      "enhed": "l",
-     "enhedspris": 158.0,
-     "pakning": "50 cl",
+     "enhedspris": 19.75,
+     "pakning": "8 × 50 cl",
      "type": "?",
-     "stykpris": 79.0,
+     "stykpris": 9.88,
      "fra": "2027-01-01",
-     "til": "2027-01-14",
+     "til": "2027-01-31",
      "noter": [],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke.",
+     "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke",
      "gaelder_nu": false,
      "foerst_set": "2026-12-30"
     },
@@ -388,6 +368,26 @@
      "noter": [],
      "pakning_usikker": false,
      "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Sælges i hele forpakninger. Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke. Ikke egnet til børn",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-30"
+    },
+    {
+     "butik": "SuperBrugsen",
+     "pris": 79.0,
+     "antal": 1,
+     "cl": 50,
+     "literpris": 158.0,
+     "maengde": 50,
+     "enhed": "l",
+     "enhedspris": 158.0,
+     "pakning": "50 cl",
+     "type": "?",
+     "stykpris": 79.0,
+     "fra": "2027-01-01",
+     "til": "2027-01-14",
+     "noter": [],
+     "pakning_usikker": false,
+     "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke.",
      "gaelder_nu": false,
      "foerst_set": "2026-12-30"
     }
