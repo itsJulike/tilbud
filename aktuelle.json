@@ -1,6 +1,6 @@
 {
- "opdateret": "2026-12-30T22:25+01:00",
- "i_dag": "2026-12-30",
+ "opdateret": "2026-12-31T14:14+01:00",
+ "i_dag": "2026-12-31",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -225,7 +225,7 @@
      "til": "2027-01-06",
      "noter": [],
      "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi eller Pepsi Max*: 24-pak 18-pak Sælges i hele forpakninger 18-24 x 33 cl. Literpris maks. 14,98 + pant. 1 pakke.",
+     "beskrivelse": "Faxe Kondi eller Pepsi Max*: 18-24 x 33 cl. Literpris maks. 14,98 + pant. 1 pakke",
      "gaelder_nu": false,
      "foerst_set": "2026-12-30"
     },
@@ -352,6 +352,26 @@
      "foerst_set": "2026-12-30"
     },
     {
+     "butik": "Brugsen",
+     "pris": 79.0,
+     "antal": 8,
+     "cl": 50,
+     "literpris": 19.75,
+     "maengde": 50,
+     "enhed": "l",
+     "enhedspris": 19.75,
+     "pakning": "8 × 50 cl",
+     "type": "?",
+     "stykpris": 9.88,
+     "fra": "2027-01-01",
+     "til": "2027-01-31",
+     "noter": [],
+     "pakning_usikker": false,
+     "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-31"
+    },
+    {
      "butik": "Kvickly",
      "pris": 79.0,
      "antal": 1,
@@ -401,51 +421,27 @@
    "alarm_max_pris": 15.0,
    "normal_literpris": null,
    "billigst_nu": {
-    "butik": "nemlig",
-    "pris": 10.0,
+    "butik": "LET-KØB",
+    "pris": 18.0,
     "antal": 1,
     "gram": 200,
-    "kilopris": 50.0,
+    "kilopris": 90.0,
     "maengde": 200,
     "enhed": "kg",
-    "enhedspris": 50.0,
+    "enhedspris": 90.0,
     "pakning": "200 g",
     "type": "?",
-    "stykpris": 10.0,
-    "fra": "2026-12-27",
-    "til": "2026-12-30",
-    "noter": [
-     "„flere varianter“, Kærgården Let ikke nævnt"
-    ],
+    "stykpris": 18.0,
+    "fra": "2026-12-28",
+    "til": "2026-12-31",
+    "noter": [],
     "pakning_usikker": false,
-    "beskrivelse": "Kærgården: 200 g · Frit valg / Flere varianter · 50,00 kr./kg",
+    "beskrivelse": "Kærgården: Original eller Let. 200 g. Kg pris 90,00 Pr. stk.",
     "gaelder_nu": true,
-    "foerst_set": "2026-12-27"
+    "foerst_set": "2026-12-24"
    },
-   "antal_nu": 6,
+   "antal_nu": 5,
    "tilbud": [
-    {
-     "butik": "nemlig",
-     "pris": 10.0,
-     "antal": 1,
-     "gram": 200,
-     "kilopris": 50.0,
-     "maengde": 200,
-     "enhed": "kg",
-     "enhedspris": 50.0,
-     "pakning": "200 g",
-     "type": "?",
-     "stykpris": 10.0,
-     "fra": "2026-12-27",
-     "til": "2026-12-30",
-     "noter": [
-      "„flere varianter“, Kærgården Let ikke nævnt"
-     ],
-     "pakning_usikker": false,
-     "beskrivelse": "Kærgården: 200 g · Frit valg / Flere varianter · 50,00 kr./kg",
-     "gaelder_nu": true,
-     "foerst_set": "2026-12-27"
-    },
     {
      "butik": "LET-KØB",
      "pris": 18.0,
