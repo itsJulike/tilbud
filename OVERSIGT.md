@@ -1,6 +1,6 @@
 # Tilbud
 
-Opdateret 31/12/2026 kl. 14:14. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
+Opdateret 31/12/2026 kl. 22:24. Data fra eTilbudsavis. Sorteret efter pris pr. liter eller kg, så forskellige størrelser kan sammenlignes. Priserne er uden pant.
 
 ## 🥤 Pepsi Max
 
@@ -47,9 +47,9 @@ Opdateret 31/12/2026 kl. 14:14. Data fra eTilbudsavis. Sorteret efter pris pr. l
 | **10,09** | 3,33 | SPAR | 79,95 | 24 × 33 cl | ? | lør 2/1 – søn 31/1 |  |
 | **11,24** | 3,71 | 365discount | 89,00 | 24 × 33 cl | ? | fre 1/1 – ons 6/1 |  |
 | **16,67** | 5,50 | føtex | 99,00 | 18 × 33 cl | dåse | fre 1/1 – tor 14/1 |  |
+| **19,75** | 9,88 | Brugsen | 79,00 | 8 × 50 cl | ? | fre 1/1 – søn 31/1 |  |
 | **19,75** | 9,88 | Kvickly | 79,00 | 8 × 50 cl | ? | fre 1/1 – søn 31/1 |  |
 | **19,75** | 9,88 | SuperBrugsen | 79,00 | 8 × 50 cl | ? | fre 1/1 – søn 31/1 |  |
-| **19,75** | 9,88 | Brugsen | 79,00 | 8 × 50 cl | ? | fre 1/1 – søn 31/1 |  |
 | **158,00** | 79,00 | Kvickly | 79,00 | 50 cl | ? | fre 1/1 – tor 14/1 |  |
 | **158,00** | 79,00 | SuperBrugsen | 79,00 | 50 cl | ? | fre 1/1 – tor 14/1 |  |
 

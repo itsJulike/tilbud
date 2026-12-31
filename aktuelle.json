@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T14:14+01:00",
+ "opdateret": "2026-12-31T22:24+01:00",
  "i_dag": "2026-12-31",
  "varer": [
   {
@@ -312,6 +312,26 @@
      "foerst_set": "2026-12-30"
     },
     {
+     "butik": "Brugsen",
+     "pris": 79.0,
+     "antal": 8,
+     "cl": 50,
+     "literpris": 19.75,
+     "maengde": 50,
+     "enhed": "l",
+     "enhedspris": 19.75,
+     "pakning": "8 × 50 cl",
+     "type": "?",
+     "stykpris": 9.88,
+     "fra": "2027-01-01",
+     "til": "2027-01-31",
+     "noter": [],
+     "pakning_usikker": false,
+     "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke",
+     "gaelder_nu": false,
+     "foerst_set": "2026-12-31"
+    },
+    {
      "butik": "Kvickly",
      "pris": 79.0,
      "antal": 8,
@@ -350,26 +370,6 @@
      "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke",
      "gaelder_nu": false,
      "foerst_set": "2026-12-30"
-    },
-    {
-     "butik": "Brugsen",
-     "pris": 79.0,
-     "antal": 8,
-     "cl": 50,
-     "literpris": 19.75,
-     "maengde": 50,
-     "enhed": "l",
-     "enhedspris": 19.75,
-     "pakning": "8 × 50 cl",
-     "type": "?",
-     "stykpris": 9.88,
-     "fra": "2027-01-01",
-     "til": "2027-01-31",
-     "noter": [],
-     "pakning_usikker": false,
-     "beskrivelse": "Faxe Kondi, Pepsi Max, Booster, Royal Classic eller Pilsner: Flere varianter. 8 x 50 cl./18,20,24 x 33 cl. Literpris maks. 19,75 + pant. 1 pakke",
-     "gaelder_nu": false,
-     "foerst_set": "2026-12-31"
     },
     {
      "butik": "Kvickly",
