@@ -1,6 +1,6 @@
 {
- "opdateret": "2027-01-01T22:41+01:00",
- "i_dag": "2027-01-01",
+ "opdateret": "2027-01-02T13:22+01:00",
+ "i_dag": "2027-01-02",
  "varer": [
   {
    "navn": "Pepsi Max",
@@ -10,26 +10,28 @@
    "alarm_max_pris": null,
    "normal_literpris": 14.9,
    "billigst_nu": {
-    "butik": "365discount",
-    "pris": 89.0,
+    "butik": "Løvbjerg",
+    "pris": 67.67,
     "antal": 24,
     "cl": 33,
-    "literpris": 11.24,
+    "literpris": 8.54,
     "maengde": 33,
     "enhed": "l",
-    "enhedspris": 11.24,
+    "enhedspris": 8.54,
     "pakning": "24 × 33 cl",
-    "type": "?",
-    "stykpris": 3.71,
-    "fra": "2027-01-01",
-    "til": "2027-01-06",
-    "noter": [],
+    "type": "dåse",
+    "stykpris": 2.82,
+    "fra": "2027-01-02",
+    "til": "2027-01-07",
+    "noter": [
+     "antal udregnet fra samlet mængde"
+    ],
     "pakning_usikker": false,
-    "beskrivelse": "Faxe Kondi eller Pepsi Max*: 18-24 x 33 cl. Literpris maks. 14,98 + pant. 1 pakke",
+    "beskrivelse": "Pepsi Max el. Faxe Kondi sodavand el. Egekilde danskvand: 33 cl/18/24 ds Pr ltr max 11,39 Excl pant",
     "gaelder_nu": true,
     "foerst_set": "2026-12-30"
    },
-   "antal_nu": 7,
+   "antal_nu": 10,
    "tilbud": [
     {
      "butik": "Løvbjerg",
@@ -50,7 +52,7 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "Pepsi Max el. Faxe Kondi sodavand el. Egekilde danskvand: 33 cl/18/24 ds Pr ltr max 11,39 Excl pant",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-30"
     },
     {
@@ -72,7 +74,7 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "Pepsi Max, Faxe Kondi, Royal Classic, Royal Pilsner eller Faxe Kondi Booster: IKKE EGNET TIL BØRN Faxe Kondi 24 x 33 cl, Pepsi Max 20 x 33 cl, Royal Classic eller Royal Pilsner 18 x 33 cl eller Faxe Kondi Booster 8 x 50 cl. Max. literpris 19,99. Afhentningspris. + pant.",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-30"
     },
     {
@@ -92,7 +94,7 @@
      "noter": [],
      "pakning_usikker": false,
      "beskrivelse": "Pepsi Max, Faxe Kondi, Royal Classic, Royal Pilsner eller Faxe Kondi Booster: Ikke egnet til børn Faxe Kondi 24 x 33 cl, Pepsi Max 20 x 33 cl, Royal Classic eller Royal Pilsner 18 x 33 cl eller Faxe Kondi Booster 8 x 50 cl. Max. literpris 19,99. Sælges kun i hele rammer. Pr. ramme + pant",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-30"
     },
     {
@@ -266,7 +268,7 @@
     "gaelder_nu": true,
     "foerst_set": "2026-12-23"
    },
-   "antal_nu": 1,
+   "antal_nu": 2,
    "tilbud": [
     {
      "butik": "Lidl",
@@ -309,7 +311,7 @@
      ],
      "pakning_usikker": false,
      "beskrivelse": "Kærgården smør: 200 g | Pr kg 94,95",
-     "gaelder_nu": false,
+     "gaelder_nu": true,
      "foerst_set": "2026-12-30"
     }
    ]
